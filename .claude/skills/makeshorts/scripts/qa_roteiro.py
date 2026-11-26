@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Portão do ROTEIRO (makeshorts 1.2.0) — roda antes de gastar render ou crédito de avatar.
+"""Portêo do ROTEIRO (makeshorts 1.2.0) — roda antes de gastar render ou crédito de avatar.
 
-Lê a fala de cada arquivo (seção `### FALA` — mesmo formato do promoavatar3; sem a seção, o texto inteiro menos
+Lê a fala de cada arquivo (seçêo `### FALA` — mesmo formato do promoavatar3; sem a seçêo, o texto inteiro menos
 títulos) e confere o que é mecânico nas regras de `references/roteiro.md`:
 
 FALHA (sai 1): gancho com mais de 9 palavras · abertura proibida ("olá", "você sabia", "neste vídeo"…) ·
@@ -10,7 +10,7 @@ AVISO:         palavras fora da faixa do perfil · depoimento/bastidor que preci
                "ninguém dublou", "custou zero"…) · "fica até o fim" · nenhum CTA ou mais de um tipo de CTA.
 LOTE:          frase (≥ 6 palavras) repetida em 2+ arquivos → aviso de "template repetitivo" (YouTube).
 
-Não mede: se o gancho passa no teste da lacuna, se a tese toma lado, se os fatos têm fonte. Isso é do humano.
+Nêo mede: se o gancho passa no teste da lacuna, se a tese toma lado, se os fatos têm fonte. Isso é do humano.
 
 Uso: qa_roteiro.py v1.md [v2.md ...] [--profile divulgacao] [--keyword agentes] [--json]
 """
@@ -58,7 +58,7 @@ def check(path, prof, keyword):
     fala = fala_of(Path(path).read_text(encoding="utf-8"))
     ws = words_of(fala)
     if not ws:
-        add("FALHA", "fala", "sem texto de fala (use a seção ### FALA)")
+        add("FALHA", "fala", "sem texto de fala (use a seçêo ### FALA)")
         return res, fala
     lo, hi = prof["words"]
     add("OK" if lo <= len(ws) <= hi else "AVISO", "palavras (perfil)", f"{len(ws)} palavras — perfil {lo}–{hi}")
@@ -79,7 +79,7 @@ def check(path, prof, keyword):
         if hits else "nada a conferir")
     bait = [b for b in BAIT if b in nf]
     if bait:
-        add("AVISO", "retenção forçada", f"“{bait[0]}” — troque por loop aberto")
+        add("AVISO", "retençêo forçada", f"“{bait[0]}” — troque por loop aberto")
     fim = norm(" ".join(sentences(fala)[-2:]))
     kinds = [k for k, pats in CTA.items() if any(p in fim for p in pats)]
     add("OK" if len(kinds) == 1 else "AVISO", "CTA no fim",
@@ -128,7 +128,7 @@ def main():
                 print(f"  {icon[c['status']]} {c['item']:24} {c['detalhe']}")
         for r in rep:
             print(f"\n⚠️  frase repetida em {len(r['arquivos'])} roteiros ({', '.join(r['arquivos'])}): “{r['frase'][:90]}”")
-        print("\nRESULTADO:", "REPROVADO" if falhou else "APROVADO (falta: teste da lacuna, tese, fontes — revisão humana)")
+        print("\nRESULTADO:", "REPROVADO" if falhou else "APROVADO (falta: teste da lacuna, tese, fontes — revisêo humana)")
     sys.exit(1 if falhou else 0)
 
 

@@ -1,24 +1,24 @@
 #!/usr/bin/env python3
-"""qa_short.py — portão de qualidade de um reel/short antes de mostrar ao Nei ou publicar.
+"""qa_short.py — portêo de qualidade de um reel/short antes de mostrar ao Nei ou publicar.
 
 Lê o contrato em references/reel-profiles.json (perfil: divulgacao | tutorial | mini-aula).
-Só ffmpeg/ffprobe, local, sem API. O que ele mede (e o que NÃO mede) está em spec-reel.md.
+Só ffmpeg/ffprobe, local, sem API. O que ele mede (e o que NêO mede) está em spec-reel.md.
 
 BLOQUEIA (FALHA, sai 1):
-  - duração acima do máximo do perfil / abaixo do mínimo
+  - duraçêo acima do máximo do perfil / abaixo do mínimo
   - formato ≠ 1080x1920, fps ≠ 30, codec ≠ h264/aac
   - sem áudio; loudness fora de -14 ±1 LUFS
-  - QUALQUER medição que não pôde ser feita (erro de ffmpeg vira falha, nunca "OK")
+  - QUALQUER mediçêo que nêo pôde ser feita (erro de ffmpeg vira falha, nunca "OK")
   - tela preta no início
   - legendas (--srt): cue com mais palavras que o perfil, ou cues sobrepostos
-PEDE REVISÃO (AVISO, não bloqueia):
-  - duração fora da faixa ideal; true peak > -1 dBTP
-  - frame 0 com pouca informação (heurística de bordas: letra solta, fundo vazio)
+PEDE REVISêO (AVISO, nêo bloqueia):
+  - duraçêo fora da faixa ideal; true peak > -1 dBTP
+  - frame 0 com pouca informaçêo (heurística de bordas: letra solta, fundo vazio)
   - trechos sem mudança visual acima de static_review_s (lista os intervalos)
   - texto do post (--post) sem CTA reconhecido ou com mais de 5 hashtags
 
-NÃO mede: se o gancho é bom, se a prova é real, pronúncia, colisão de legenda com rosto.
-Isso é revisão humana — use --sheet para gerar a folha de quadros.
+NêO mede: se o gancho é bom, se a prova é real, pronúncia, colisêo de legenda com rosto.
+Isso é revisêo humana — use --sheet para gerar a folha de quadros.
 
 Uso:
   python3 qa_short.py video.mp4 [--profile divulgacao] [--srt legendas.srt] [--post texto.txt]
@@ -62,7 +62,7 @@ def loudness(path):
     i = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
     tp = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r.stderr)
     if not i:
-        raise MeasureError("loudness: ffmpeg não devolveu a loudness integrada")
+        raise MeasureError("loudness: ffmpeg nêo devolveu a loudness integrada")
     return float(i[-1]), (float(tp[-1]) if tp else None)
 
 
@@ -74,11 +74,11 @@ def black_start(path):
 
 
 def frame0_information(path):
-    """Fração de pixels de borda no frame 0 (270x480, cinza). Letra solta/fundo vazio ≈ < 0,02."""
+    """Fraçêo de pixels de borda no frame 0 (270x480, cinza). Letra solta/fundo vazio ≈ < 0,02."""
     r = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-frames:v", "1", "-vf", "scale=270:480,format=gray",
                         "-f", "rawvideo", "-"], capture_output=True)
     if r.returncode != 0 or len(r.stdout) != 270 * 480:
-        raise MeasureError("frame 0: não foi possível decodificar")
+        raise MeasureError("frame 0: nêo foi possível decodificar")
     px, w, h, edges = r.stdout, 270, 480, 0
     for y in range(1, h - 1):
         row = y * w
@@ -97,7 +97,7 @@ def band_changes(path, top_frac, fps=4, thr=15.0, merge_s=0.5):
                         f"fps={fps},crop=iw:ih*{top_frac:.4f}:0:0,scale={w}:{h},format=gray", "-f", "rawvideo", "-"],
                        capture_output=True)
     if r.returncode != 0 or not r.stdout:
-        raise MeasureError("faixa do topo: não foi possível decodificar")
+        raise MeasureError("faixa do topo: nêo foi possível decodificar")
     n = w * h
     frames = [r.stdout[i:i + n] for i in range(0, len(r.stdout) - n + 1, n)]
     ts = []
@@ -116,7 +116,7 @@ def static_gaps(path, dur, limit, fps=2, thr=6.0):
     r = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-vf", f"fps={fps},scale={w}:{h},format=gray",
                         "-f", "rawvideo", "-"], capture_output=True)
     if r.returncode != 0 or not r.stdout:
-        raise MeasureError("detecção de mudanças: não foi possível decodificar")
+        raise MeasureError("detecçêo de mudanças: nêo foi possível decodificar")
     n = w * h
     frames = [r.stdout[i:i + n] for i in range(0, len(r.stdout) - n + 1, n)]
     ts = [0.0]
@@ -160,7 +160,7 @@ def parse_words(path):
 
 
 def _read(fn, path):
-    """Leitura de arquivo auxiliar: erro de leitura vira medição não feita (FALHA), nunca exceção sem relatório."""
+    """Leitura de arquivo auxiliar: erro de leitura vira mediçêo nêo feita (FALHA), nunca exceçêo sem relatório."""
     try:
         return fn(path)
     except (OSError, ValueError, KeyError, TypeError) as e:
@@ -188,10 +188,10 @@ def main():
     ap.add_argument("video")
     ap.add_argument("--profile", default="divulgacao")
     ap.add_argument("--profiles", help="arquivo reel-profiles.json alternativo (o mesmo que o explicavideos usa)")
-    ap.add_argument("--srt", help="legendas do vídeo (SRT) para conferir 1–3 palavras e sobreposição")
+    ap.add_argument("--srt", help="legendas do vídeo (SRT) para conferir 1–3 palavras e sobreposiçêo")
     ap.add_argument("--layout", choices=["empilhado"], help="empilhado: mede a troca de imagem na faixa de cima (0–704 px)")
-    ap.add_argument("--words", help="legenda palavra a palavra em JSON (start + dur|end): reprova duração ≤ 0 e sobreposição")
-    ap.add_argument("--post", "--caption", dest="post", help="texto do POST (legenda da rede), não a legenda do vídeo")
+    ap.add_argument("--words", help="legenda palavra a palavra em JSON (start + dur|end): reprova duraçêo ≤ 0 e sobreposiçêo")
+    ap.add_argument("--post", "--caption", dest="post", help="texto do POST (legenda da rede), nêo a legenda do vídeo")
     ap.add_argument("--sheet", help="grava a folha de quadros (0 s, 2 s, 5 s, meio, fim)")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--report", help="grava o relatório JSON neste arquivo")
@@ -207,7 +207,7 @@ def main():
         try:
             return fn()
         except MeasureError as e:
-            add("FALHA", item, f"medição não feita — {e}")
+            add("FALHA", item, f"mediçêo nêo feita — {e}")
             return None
 
     info = measure("ffprobe", lambda: probe(a.video))
@@ -219,13 +219,13 @@ def main():
 
     d = prof["duration"]
     if dur > d["max"]:
-        add("FALHA", "duração", f"{dur:.1f}s — máximo do perfil {a.profile} é {d['max']} s")
+        add("FALHA", "duraçêo", f"{dur:.1f}s — máximo do perfil {a.profile} é {d['max']} s")
     elif dur < d["min"]:
-        add("FALHA", "duração", f"{dur:.1f}s — mínimo do perfil {a.profile} é {d['min']} s")
+        add("FALHA", "duraçêo", f"{dur:.1f}s — mínimo do perfil {a.profile} é {d['min']} s")
     elif not d["ideal"][0] <= dur <= d["ideal"][1]:
-        add("AVISO", "duração", f"{dur:.1f}s — ideal do perfil: {d['ideal'][0]}–{d['ideal'][1]} s")
+        add("AVISO", "duraçêo", f"{dur:.1f}s — ideal do perfil: {d['ideal'][0]}–{d['ideal'][1]} s")
     else:
-        add("OK", "duração", f"{dur:.1f}s")
+        add("OK", "duraçêo", f"{dur:.1f}s")
 
     cv = common["video"]
     if not v:
@@ -250,7 +250,7 @@ def main():
             add("OK" if ok else "FALHA", "loudness", f"{lufs:.1f} LUFS" + ("" if ok else
                 f" — normalizar para {ca['lufs']} ±{ca['lufs_tolerance']} (ffmpeg -af loudnorm=I=-14:TP=-1.5:LRA=11)"))
             if tp is None:
-                add("FALHA", "true peak", "não medido — medição obrigatória")
+                add("FALHA", "true peak", "nêo medido — mediçêo obrigatória")
             elif tp > ca["true_peak_max"]:
                 add("AVISO", "true peak", f"{tp:.1f} dBTP — manter ≤ {ca['true_peak_max']}")
 
@@ -263,7 +263,7 @@ def main():
                 add("OK", "sem tela preta inicial", "imagem desde o frame 0")
         info0 = measure("frame 0", lambda: frame0_information(a.video))
         if info0 is not None:
-            add("OK" if info0 >= 0.02 else "AVISO", "frame 0 (informação)",
+            add("OK" if info0 >= 0.02 else "AVISO", "frame 0 (informaçêo)",
                 f"{info0:.3f} de bordas" + ("" if info0 >= 0.02 else " — pouco conteúdo: letra solta ou fundo vazio? revisar a capa"))
         gaps = measure("mudanças visuais", lambda: static_gaps(a.video, dur, common["rhythm"]["static_review_s"]))
         if gaps is not None:
@@ -283,7 +283,7 @@ def main():
             med = sorted(ints)[len(ints) // 2]
             if longos:
                 add("AVISO", "troca de imagem (topo)", f"mediana {med} s; {len(longos)} trechos acima de {lim} s: "
-                    + ", ".join(f"{x}s (+{g}s)" for x, g in longos) + " — imagem nova a cada 2–3 s; pulso de brilho não conta")
+                    + ", ".join(f"{x}s (+{g}s)" for x, g in longos) + " — imagem nova a cada 2–3 s; pulso de brilho nêo conta")
             else:
                 add("OK", "troca de imagem (topo)", f"{len(ch)} trocas, mediana {med} s")
 
@@ -304,7 +304,7 @@ def main():
             add("FALHA" if longas else "OK", "legendas (palavras)", f"{len(longas)} de {len(cues)} cues com mais de {mw} palavras"
                 + (f" — ex.: “{longas[0][2]}”" if longas else ""))
             sobre = sum(1 for p, q in zip(cues, cues[1:]) if q[0] < p[1] - 0.01)
-            add("FALHA" if sobre else "OK", "legendas (sobreposição)", f"{sobre} sobreposições")
+            add("FALHA" if sobre else "OK", "legendas (sobreposiçêo)", f"{sobre} sobreposições")
             fim = cues[-1][1]
             if fim < dur - 3:
                 add("AVISO", "legendas (cobertura)", f"última legenda termina em {fim:.1f}s de {dur:.1f}s")
@@ -319,12 +319,12 @@ def main():
                 add("FALHA", "palavras (tempo)", "nenhuma palavra no arquivo")
             elif neg or sob:
                 ex = f"“{neg[0][2]}” {neg[0][0]:.2f}s dur {neg[0][1] - neg[0][0]:.2f}" if neg else f"“{sob[0][0][2]}”/“{sob[0][1][2]}”"
-                add("FALHA", "palavras (tempo)", f"{len(neg)} com duração ≤ 0 (ficam presas na tela), {len(sob)} sobrepostas — ex.: {ex}")
+                add("FALHA", "palavras (tempo)", f"{len(neg)} com duraçêo ≤ 0 (ficam presas na tela), {len(sob)} sobrepostas — ex.: {ex}")
             else:
-                add("OK", "palavras (tempo)", f"{len(ws)} palavras, sem duração ≤ 0 nem sobreposição")
+                add("OK", "palavras (tempo)", f"{len(ws)} palavras, sem duraçêo ≤ 0 nem sobreposiçêo")
 
     if not a.srt and not getattr(a, "words", None):
-        add("AVISO", "legendas", "não verificadas (passe --srt ou --words); reel sem legenda conferida não vai pro Nei")
+        add("AVISO", "legendas", "nêo verificadas (passe --srt ou --words); reel sem legenda conferida nêo vai pro Nei")
 
     if a.post:
         txt = Path(a.post).read_text(encoding="utf-8")
@@ -357,7 +357,7 @@ def finish(a, res, prof, version):
         for s, i, d in res:
             print(f"{icon[s]} {i:24} {d}")
         print(f"\nperfil {a.profile} · contrato {version}")
-        print("RESULTADO:", "REPROVADO" if falhou else "APROVADO (falta a revisão humana: gancho, prova, pronúncia)")
+        print("RESULTADO:", "REPROVADO" if falhou else "APROVADO (falta a revisêo humana: gancho, prova, pronúncia)")
     sys.exit(1 if falhou else 0)
 
 

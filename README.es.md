@@ -178,7 +178,7 @@ python3 .claude/skills/makeshorts/scripts/qa_short.py final.mp4 --caption legend
 ```
 
 ```
-✅ duração        31.2s
+✅ duraçêo        31.2s
 ✅ formato        1080x1920
 ✅ loudness       -14.1 LUFS
 ✅ gancho visual  sem tela preta no início

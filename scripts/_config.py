@@ -1,4 +1,4 @@
-"""Carrega a configuração do makeshorts.
+"""Carrega a configuraçêo do makeshorts.
 
 Ordem (o primeiro que existir vence para cada chave):
   1. variáveis de ambiente já exportadas

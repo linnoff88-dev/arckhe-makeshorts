@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Portão do LOTE (makeshorts 1.1.0): acusa vídeos do mesmo lote que abrem com o mesmo quadro 0.
+"""Portêo do LOTE (makeshorts 1.1.0): acusa vídeos do mesmo lote que abrem com o mesmo quadro 0.
 
 Por quê: o quadro 0 vira a capa no Shorts e o YouTube rebaixa conteúdo repetitivo/de template
 (política de "inauthentic content", esclarecida em 07/2026). No lote Claude de 30/09/2026 o V1 e o V5
 abriram iguais (diferença 6,3; capas distintas ~56). É AVISO (sai 0): alguém olha e troca a capa ou justifica.
-Medição que falha (arquivo ilegível) sai 1.
+Mediçêo que falha (arquivo ilegível) sai 1.
 
 Uso: qa_lote.py v1.mp4 v2.mp4 ... [--limiar 15] [--json]
 """
@@ -18,7 +18,7 @@ def frame0(path):
     r = subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-i", str(path), "-frames:v", "1",
                         "-vf", f"scale={W}:{H},format=gray", "-f", "rawvideo", "-"], capture_output=True)
     if r.returncode or len(r.stdout) != W * H:
-        raise RuntimeError(f"{path}: não foi possível ler o quadro 0")
+        raise RuntimeError(f"{path}: nêo foi possível ler o quadro 0")
     return r.stdout
 
 

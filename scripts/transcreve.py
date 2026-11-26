@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""transcreve.py — transcrição com tempo por palavra (para legendas) no backend de MS_TRANSCRICAO.
+"""transcreve.py — transcriçêo com tempo por palavra (para legendas) no backend de MS_TRANSCRICAO.
 
   python3 scripts/transcreve.py --in narracao.wav --outdir ws/transcricao [--backend groq]
 
 Backends:
-  inemavox  Whisper large-v3 local (GPU)     — padrão na máquina INEMA
+  inemavox  Whisper large-v3 local (GPU)     — padrêo na máquina INEMA
   groq      Whisper na Groq (pago, barato)   — exige GROQ_API_KEY — recomendado para VPS
   openai    Whisper da OpenAI (pago)         — exige OPENAI_API_KEY
 Saída: <outdir>/transcript.json (segmentos + palavras quando o backend fornece) e transcript.txt
@@ -48,7 +48,7 @@ def main():
         py = vox / "venv/bin/python"
         subprocess.run([str(py if py.exists() else "python3"), "transcrever_v1.py", "--in", str(ent),
                         "--outdir", str(out), "--whisper-model", "large-v3", "--words"], cwd=vox, check=True)
-        print(f"OK transcrição (inemavox) → {out}")
+        print(f"OK transcriçêo (inemavox) → {out}")
         return
 
     # APIs: enviar só o áudio (mp3 mono 64k) para caber no limite de upload
@@ -70,7 +70,7 @@ def main():
 
     (out / "transcript.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / "transcript.txt").write_text(r.get("text", ""), encoding="utf-8")
-    print(f"OK transcrição ({backend}) → {out}")
+    print(f"OK transcriçêo ({backend}) → {out}")
 
 
 if __name__ == "__main__":

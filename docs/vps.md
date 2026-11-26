@@ -1,21 +1,21 @@
 # Rodar numa VPS (sem GPU, sem voz local)
 
 O makeshorts foi pensado para a máquina INEMA (GPU + inemavox + flux local), mas **tudo que exige GPU
-tem troca por API** — e a troca é **só configuração**, no arquivo `.env`. Nenhum código muda.
+tem troca por API** — e a troca é **só configuraçêo**, no arquivo `.env`. Nenhum código muda.
 
 ## O que muda (e onde)
 
 | Etapa | Na máquina com GPU | Na VPS | Onde mudar |
 |---|---|---|---|
 | Voz | `MS_VOZ=inemavox` (chatterbox local) | `MS_VOZ=edge` (grátis) · `openai` · `elevenlabs` | `.env` → `MS_VOZ` + chave |
-| Transcrição | `MS_TRANSCRICAO=inemavox` (Whisper local) | `MS_TRANSCRICAO=groq` · `openai` | `.env` → `MS_TRANSCRICAO` + chave |
+| Transcriçêo | `MS_TRANSCRICAO=inemavox` (Whisper local) | `MS_TRANSCRICAO=groq` · `openai` | `.env` → `MS_TRANSCRICAO` + chave |
 | Imagem de apoio | `MS_IMAGEM=flux-local` | `MS_IMAGEM=nenhuma` (só b-roll real: site, GitHub, demo) | `.env` → `MS_IMAGEM` |
 | Avatar | HeyGen (já é API) | HeyGen | `.env` → `MS_AVATAR=heygen` + `HEYGEN_API_KEY` |
-| Edição | HyperFrames (CPU + Chromium) | igual | — |
+| Ediçêo | HyperFrames (CPU + Chromium) | igual | — |
 | QA | ffmpeg | igual | — |
-| Publicação | Metricool MCP | igual | conector no Claude |
+| Publicaçêo | Metricool MCP | igual | conector no Claude |
 
-Scripts que leem essa configuração: `scripts/voz.py`, `scripts/transcreve.py`.
+Scripts que leem essa configuraçêo: `scripts/voz.py`, `scripts/transcreve.py`.
 Ordem de leitura: variáveis exportadas → `.env` do repo → `~/.config/makeshorts/.env` → defaults.
 
 ### Custo aproximado por short de 30 s (referência, confira os preços atuais)
@@ -43,7 +43,7 @@ pip install --user edge-tts
 git clone https://github.com/inematds/makeshorts.git && cd makeshorts
 bash scripts/instalar.sh          # liga a skill e cria .env
 
-# 5. motor de edição (HyperFrames, roda em CPU)
+# 5. motor de ediçêo (HyperFrames, roda em CPU)
 npx hyperframes skills update general-video
 ```
 
@@ -84,6 +84,6 @@ claude "faz 5 shorts sobre ferramentas de IA gratuitas desta semana e agenda um 
 ```
 
 ## Cuidados
-- `.env` fica fora do git (`.gitignore`). Permissão `chmod 600 .env`.
+- `.env` fica fora do git (`.gitignore`). Permissêo `chmod 600 .env`.
 - Chave vazada: revogue no painel do serviço e gere outra.
-- A publicação (Metricool) e o avatar (HeyGen) sempre pedem confirmação antes de gastar/publicar.
+- A publicaçêo (Metricool) e o avatar (HeyGen) sempre pedem confirmaçêo antes de gastar/publicar.

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MakeShorts — Fábrica de Shorts com IA</title>
-<meta name="description" content="Skill do Claude Code que transforma tema, link ou clipe em short publicado: roteiro, voz ou avatar, b-roll, edição 9:16, QA e agendamento. Local ou em VPS com APIs.">
+<meta name="description" content="Skill do Claude Code que transforma tema, link ou clipe em short publicado: roteiro, voz ou avatar, b-roll, ediçêo 9:16, QA e agendamento. Local ou em VPS com APIs.">
 <link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/makeshorts/guia/">
 <link rel="alternate" hreflang="en" href="https://inematds.github.io/makeshorts/guia/en/">
 <link rel="alternate" hreflang="es" href="https://inematds.github.io/makeshorts/guia/es/">
@@ -125,7 +125,7 @@
     <div>
       <span class="chip">Skill do Claude Code · Reels · TikTok · Shorts</span>
       <h1>Do tema ao short <span class="amb">publicado</span>, numa conversa só</h1>
-      <p class="lead">Roteiro em 3 atos, voz ou avatar, b-roll real, edição vertical, portão de qualidade e agendamento nas redes — local com GPU ou numa VPS só com APIs.</p>
+      <p class="lead">Roteiro em 3 atos, voz ou avatar, b-roll real, ediçêo vertical, portêo de qualidade e agendamento nas redes — local com GPU ou numa VPS só com APIs.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
         <a class="btn ghost" href="https://github.com/inematds/makeshorts" target="_blank" rel="noopener">Ver no GitHub</a>
@@ -140,48 +140,48 @@
   <h2>Uma fábrica de shorts dentro do Claude Code</h2>
   <p class="sub">MakeShorts é uma skill (<code>/makeshorts</code>) com scripts de apoio. Você entrega um tema, um link ou um clipe gravado; ela devolve o short editado, conferido e pronto para agendar.</p>
   <div class="grid g3">
-    <div class="card"><h3>🧩 Orquestra, não reinventa</h3><p>Chama o que já funciona: HyperFrames para editar, inemavox para voz e transcrição, HeyGen para avatar, Metricool para agendar.</p></div>
+    <div class="card"><h3>🧩 Orquestra, nêo reinventa</h3><p>Chama o que já funciona: HyperFrames para editar, inemavox para voz e transcriçêo, HeyGen para avatar, Metricool para agendar.</p></div>
     <div class="card"><h3>📐 Fórmula fixa, tema variável</h3><p>Todo short segue gancho → gancho secundário → 3 passos → CTA. Três versões de roteiro para você escolher.</p></div>
-    <div class="card"><h3>✅ Qualidade medida</h3><p>Nada sai sem passar pelo <code>qa_short.py</code>: duração, formato 1080x1920, loudness, gancho visual, hashtags e CTA.</p></div>
+    <div class="card"><h3>✅ Qualidade medida</h3><p>Nada sai sem passar pelo <code>qa_short.py</code>: duraçêo, formato 1080x1920, loudness, gancho visual, hashtags e CTA.</p></div>
   </div>
 </div></section>
 
 <section id="fluxo"><div class="wrap">
   <span class="chip">Como funciona</span>
   <h2>Sete etapas, um pedido</h2>
-  <p class="sub">Cada etapa pode ser feita sozinha (os 5 modos) ou em sequência. As que custam dinheiro ou publicam sempre pedem sua confirmação.</p>
+  <p class="sub">Cada etapa pode ser feita sozinha (os 5 modos) ou em sequência. As que custam dinheiro ou publicam sempre pedem sua confirmaçêo.</p>
   <div class="flow">
     <span>Roteiro</span><span class="arr">→</span>
     <span>Voz ou avatar</span><span class="arr">→</span>
     <span>B-roll real</span><span class="arr">→</span>
-    <span>Edição 9:16</span><span class="arr">→</span>
+    <span>Ediçêo 9:16</span><span class="arr">→</span>
     <span>QA</span><span class="arr">→</span>
     <span>Agendar</span><span class="arr">→</span>
     <span>Funil de DM</span>
   </div>
   <div class="grid g4" style="margin-top:26px">
     <div class="card"><div class="num">1</div><h3>Roteiro</h3><p>~75 palavras, gancho em 3 s, fatos só de fonte oficial, 3 versões.</p></div>
-    <div class="card"><div class="num">2</div><h3>Voz / rosto</h3><p>Gravação humana, voz sintética (local ou API) ou avatar HeyGen.</p></div>
-    <div class="card"><div class="num">3</div><h3>Edição</h3><p>Visual em cima, rosto embaixo, legenda palavra a palavra, punch-in e SFX.</p></div>
-    <div class="card"><div class="num">4</div><h3>Publicação</h3><p>Legenda com benefício, até 5 hashtags, rótulo de IA, Metricool.</p></div>
+    <div class="card"><div class="num">2</div><h3>Voz / rosto</h3><p>Gravaçêo humana, voz sintética (local ou API) ou avatar HeyGen.</p></div>
+    <div class="card"><div class="num">3</div><h3>Ediçêo</h3><p>Visual em cima, rosto embaixo, legenda palavra a palavra, punch-in e SFX.</p></div>
+    <div class="card"><div class="num">4</div><h3>Publicaçêo</h3><p>Legenda com benefício, até 5 hashtags, rótulo de IA, Metricool.</p></div>
   </div>
 </div></section>
 
 <section id="pre"><div class="wrap">
   <span class="chip">Pré-requisitos</span>
   <h2>O que precisa estar na máquina</h2>
-  <p class="sub">O básico roda em qualquer Linux ou Mac. GPU e inemavox são opcionais: sem eles, troque os backends por API (veja <a href="#vps">VPS</a>).</p>
+  <p class="sub">O básico roda em qualquer Linux ou Mac. GPU e inemavox sêo opcionais: sem eles, troque os backends por API (veja <a href="#vps">VPS</a>).</p>
   <div class="grid g3">
     <div class="card"><h3>Claude Code</h3><p>Pela assinatura. É onde a skill roda.</p><pre><span class="k">npm</span> i -g @anthropic-ai/claude-code</pre></div>
-    <div class="card"><h3>ffmpeg + Python + Node</h3><p>Edição, QA e o motor HyperFrames.</p><pre><span class="k">sudo apt</span> install -y ffmpeg python3 nodejs</pre></div>
-    <div class="card"><h3>HyperFrames</h3><p>Motor de edição em HTML → MP4, roda em CPU.</p><pre><span class="k">npx</span> hyperframes skills update general-video</pre></div>
+    <div class="card"><h3>ffmpeg + Python + Node</h3><p>Ediçêo, QA e o motor HyperFrames.</p><pre><span class="k">sudo apt</span> install -y ffmpeg python3 nodejs</pre></div>
+    <div class="card"><h3>HyperFrames</h3><p>Motor de ediçêo em HTML → MP4, roda em CPU.</p><pre><span class="k">npx</span> hyperframes skills update general-video</pre></div>
   </div>
 </div></section>
 
 <section id="guia"><div class="wrap">
   <span class="chip">Guia de uso · passo a passo</span>
   <h2>Do clone ao primeiro short</h2>
-  <p class="sub">Cinco passos. Os comandos são os do repositório, prontos para copiar.</p>
+  <p class="sub">Cinco passos. Os comandos sêo os do repositório, prontos para copiar.</p>
 
   <div class="step"><div class="b">1</div><div>
     <h3>Clone e instale</h3>
@@ -211,10 +211,10 @@
   </div></div>
 
   <div class="step"><div class="b">4</div><div>
-    <h3>Passe pelo portão de QA</h3>
-    <p>A skill roda sozinha, mas você pode rodar à mão. Exit 1 reprova e diz o que corrigir.</p>
+    <h3>Passe pelo portêo de QA</h3>
+    <p>A skill roda sozinha, mas você pode rodar à mêo. Exit 1 reprova e diz o que corrigir.</p>
 <pre><span class="k">python3</span> .claude/skills/makeshorts/scripts/qa_short.py final.mp4 --caption legenda.txt
-<span class="c">✅ duração        31.2s
+<span class="c">✅ duraçêo        31.2s
 ✅ formato        1080x1920
 ✅ loudness       -14.1 LUFS
 ✅ gancho visual  sem tela preta no início
@@ -234,8 +234,8 @@ RESULTADO: APROVADO</span></pre>
   <h2>Sem GPU, sem voz local: só muda o <code>.env</code></h2>
   <p class="sub">Nenhum código muda. Os scripts <code>voz.py</code> e <code>transcreve.py</code> leem o backend do <code>.env</code> e chamam a API certa.</p>
   <div class="grid g2">
-    <div class="card"><h3>🖥️ Máquina com GPU</h3><p>Voz: <code>inemavox</code> (chatterbox, voz clonada local) · Transcrição: <code>inemavox</code> (Whisper large-v3) · Imagem: <code>flux-local</code>.</p></div>
-    <div class="card"><h3>☁️ VPS</h3><p>Voz: <code>edge</code> (grátis), <code>openai</code> ou <code>elevenlabs</code> (sua voz clonada) · Transcrição: <code>groq</code> ou <code>openai</code> · Imagem: <code>nenhuma</code> (b-roll real).</p></div>
+    <div class="card"><h3>🖥️ Máquina com GPU</h3><p>Voz: <code>inemavox</code> (chatterbox, voz clonada local) · Transcriçêo: <code>inemavox</code> (Whisper large-v3) · Imagem: <code>flux-local</code>.</p></div>
+    <div class="card"><h3>☁️ VPS</h3><p>Voz: <code>edge</code> (grátis), <code>openai</code> ou <code>elevenlabs</code> (sua voz clonada) · Transcriçêo: <code>groq</code> ou <code>openai</code> · Imagem: <code>nenhuma</code> (b-roll real).</p></div>
   </div>
 <pre style="margin-top:18px"><span class="c"># .env típico de VPS</span>
 <span class="k">MS_VOZ</span>=edge
@@ -247,7 +247,7 @@ RESULTADO: APROVADO</span></pre>
 <span class="c"># testar cada peça</span>
 <span class="k">python3</span> scripts/voz.py --texto <span class="s">"Teste de voz."</span> --out /tmp/t.mp3
 <span class="k">python3</span> scripts/transcreve.py --in /tmp/t.mp3 --outdir /tmp/tr</pre>
-  <p class="sub" style="margin-top:14px">Instalação completa no Ubuntu, custos de referência e uso com tmux: <a href="https://github.com/inematds/makeshorts/blob/main/docs/vps.md" target="_blank" rel="noopener">docs/vps.md</a>.</p>
+  <p class="sub" style="margin-top:14px">Instalaçêo completa no Ubuntu, custos de referência e uso com tmux: <a href="https://github.com/inematds/makeshorts/blob/main/docs/vps.md" target="_blank" rel="noopener">docs/vps.md</a>.</p>
 </div></section>
 
 <section id="exemplos"><div class="wrap">
@@ -256,8 +256,8 @@ RESULTADO: APROVADO</span></pre>
   <p class="sub">Um short de 30 segundos, ato por ato. Mesma espinha, qualquer tema.</p>
   <div class="grid g4">
     <div class="card"><span class="chip">0–3s</span><h3>Gancho</h3><p>"Tem uma IA nova que edita teus vídeos sozinha."</p></div>
-    <div class="card"><span class="chip">3–8s</span><h3>Gancho secundário</h3><p>"E não é o CapCut. Nem o Premiere."</p></div>
-    <div class="card"><span class="chip">8–28s</span><h3>Entrega</h3><p>"Passo 1… passo 2… passo 3…" — direto, sem enrolação.</p></div>
+    <div class="card"><span class="chip">3–8s</span><h3>Gancho secundário</h3><p>"E nêo é o CapCut. Nem o Premiere."</p></div>
+    <div class="card"><span class="chip">8–28s</span><h3>Entrega</h3><p>"Passo 1… passo 2… passo 3…" — direto, sem enrolaçêo.</p></div>
     <div class="card"><span class="chip">28s+</span><h3>CTA</h3><p>"Comenta IA que eu te mando o passo a passo."</p></div>
   </div>
 </div></section>
