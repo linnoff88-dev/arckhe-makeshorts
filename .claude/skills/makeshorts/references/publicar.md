@@ -59,7 +59,7 @@ Os números que decidem (calibrar com o histórico próprio depois de 10–20 sh
 - **Instagram — skip rate** (% que pulou nos primeiros 3 s, métrica oficial desde 08/2025): < 20% forte, 20–30% ok.
 - **YouTube — viewed vs swiped away**: > 70% ótimo, ~50% média, < 30% o short morre.
 - % médio assistido e curva de retençêo (queda entre 3 s e o meio).
-- **Envios/compartilhamentos** e salvamentos; cliques para o inema.club.
+- **Envios/compartilhamentos** e salvamentos; cliques para o ARCKHÉ AI.
 
 Uma vez por semana: `getAnalyticsDataByMetrics` → quais ganchos/temas performaram → fazer mais
 daquilo. Anotar em `~/projetos/output/makeshorts/metricas.md` (tema, gancho, views, comentários).

@@ -31,8 +31,8 @@ def load(path):
     if data and isinstance(data[0], dict) and "words" in data[0] and not ("palavra" in data[0] or "word" in data[0]):
         data, wrap, outer = [w for seg in data for w in seg.get("words") or []], None, None
     if data and not any(k in data[0] for k in ("palavra", "word")):
-        raise ValueError("sem tempo por palavra (só segmentos/frases — o inemavox exporta assim). "
-                         "Rode de novo: transcreve.py (inemavox com --words) ou transcrever_v1.py --words")
+        raise ValueError("sem tempo por palavra (só segmentos/frases — o ARCKHÉvox exporta assim). "
+                         "Rode de novo: transcreve.py (ARCKHÉvox com --words) ou transcrever_v1.py --words")
     return data, wrap, outer
 
 

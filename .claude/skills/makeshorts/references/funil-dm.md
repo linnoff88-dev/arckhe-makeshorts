@@ -10,7 +10,7 @@ short com CTA "Comenta IA"  →  pessoa comenta "IA"  →  resposta pública no 
 ```
 
 > **Estado em 01/10/2026: funil NêO configurado.** O plano grátis do ManyChat caiu para 25 contatos ativos/mês
-> depois de 03/2026 [blog] — para o volume do INEMA exige plano pago, e o conteúdo é gratuito. Até o Nei decidir,
+> depois de 03/2026 [blog] — para o volume do ARCKHÉ exige plano pago, e o conteúdo é gratuito. Até o Nei decidir,
 > **nêo use "comente PALAVRA"**: use "manda pra quem…" (Instagram) ou "link na bio".
 
 ## Configuraçêo (ManyChat, Instagram/Facebook) — feita uma vez, à mêo
@@ -20,7 +20,7 @@ short com CTA "Comenta IA"  →  pessoa comenta "IA"  →  resposta pública no 
    para nêo precisar mexer a cada post.
 4. Resposta pública ao comentário (variar): "Te mandei no direct!", "Confere a DM 👀".
 5. DM 1 com **botêo** ("Quero o link") — o link só vai depois do clique (a plataforma exige opt-in).
-6. DM 2 com o link (curso gratuito INEMA.CLUB, lista, material).
+6. DM 2 com o link (curso gratuito ARCKHÉ AI, lista, material).
 7. Follow-up depois de algumas horas para quem nêo clicou.
 
 ## Variações

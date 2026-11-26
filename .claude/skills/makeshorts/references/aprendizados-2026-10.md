@@ -7,7 +7,7 @@ Relatórios completos: `~/projetos/wifi/RELATORIO-CAPACIDADE-VIDEO-VIRAL-2026-10
 
 ## O que aconteceu em cada projeto
 
-- **inema-areas-viral (28/09)** — skill errada (`video-explicativo`), sem rosto, voz `rachel` inglesa falando PT,
+- **ARCKHÉ-areas-viral (28/09)** — skill errada (`video-explicativo`), sem rosto, voz `rachel` inglesa falando PT,
   9 assuntos por vídeo, sem legenda, sem imagem, ~7,5 s por cena. [Nei] "nem estagiária faria algo têo ruim".
   → Regras: rosto/voz do Nei, uma ideia por short, legenda, prova real, protótipo antes de lote.
 - **Lote Claude Fable (30/09, `output/virais-nei-2026-09-30`)** — melhor gramática viral [Nei: "o Claude foi
@@ -16,7 +16,7 @@ Relatórios completos: `~/projetos/wifi/RELATORIO-CAPACIDADE-VIDEO-VIRAL-2026-10
   → Regras: cena crível e mesmo mundo, troca a cada 2–3 s, bastidores verdadeiros, nada de notícia simulada,
   `qa_lote.py`.
 - **Lote Codex Astra (30/09, `istoreal-gpt/delivery`)** — ensinou mais (uma regra prática por vídeo) e rotulou a
-  IA o tempo todo, mas 720p (reprovado no QA), abertura no close do rosto, sem CTA do INEMA.
+  IA o tempo todo, mas 720p (reprovado no QA), abertura no close do rosto, sem CTA do ARCKHÉ.
   → Regras: "regra prática" no passo zero, rótulo "cena criada com IA", CTA obrigatório.
 - **promoavatar3** — [Nei] "tem bom resultado"; publicaçêo manual. Layout empilhado (topo imagem+manchete, meio
   avatar+legenda, base painel) e prompts com passo zero e oficina de gancho → importados aqui.
@@ -24,7 +24,7 @@ Relatórios completos: `~/projetos/wifi/RELATORIO-CAPACIDADE-VIDEO-VIRAL-2026-10
   troca a cada ~6,3 s (mediana); 57% dos `alc` > 40 s; só fotos geradas. → Portêo `--words`; troca 2–3 s;
   1 prova real em cada 3 visuais.
 - **explicavideos** — conteúdo mais útil (aulas reais, avatar do Nei); modo reel corrigido na 2.4.5 (QA por bloco,
-  recibo com impressêo, strict exigido). Motor padrêo para divulgaçêo INEMA.
+  recibo com impressêo, strict exigido). Motor padrêo para divulgaçêo ARCKHÉ.
 
 ## Medido com as ferramentas novas (1.2.0, 01/10/2026)
 - [local] C184 do promoavatar3: imagem do topo parada 9,0 s, 5,5 s, **16,2 s** e 9,5 s (`--layout empilhado`);
@@ -33,7 +33,7 @@ Relatórios completos: `~/projetos/wifi/RELATORIO-CAPACIDADE-VIDEO-VIRAL-2026-10
 - [local] 36 roteiros do C184 (`qa_roteiro.py`): 5 com gancho > 9 palavras; "A IA pode ser igual à de todo
   mundo" repetida em **9 roteiros** (risco de template repetitivo); os aprovados têm 111–134 palavras (45–53 s) →
   contrato 1.2.0 com divulgaçêo ideal 20–50 s / 60–125 palavras.
-- [local] O backend local `inemavox` só dava tempo por frase; desde 02/10/2026 `transcrever_v1.py --words` grava o tempo por palavra (GPU; 126 palavras em 50 s do C184).
+- [local] O backend local `ARCKHÉvox` só dava tempo por frase; desde 02/10/2026 `transcrever_v1.py --words` grava o tempo por palavra (GPU; 126 palavras em 50 s do C184).
 
 ## O que as redes premiam em 2026
 
@@ -54,6 +54,6 @@ Relatórios completos: `~/projetos/wifi/RELATORIO-CAPACIDADE-VIDEO-VIRAL-2026-10
 - Duraçêo: 35–50 s com retençêo alta [blog]; o que conta é % assistido.
 
 ## Lacunas abertas
-- Formato real de 5–8 criadores BR de IA (baixar últimos Reels/Shorts pelo inemavox e medir gancho, 1º corte, CTA).
+- Formato real de 5–8 criadores BR de IA (baixar últimos Reels/Shorts pelo ARCKHÉvox e medir gancho, 1º corte, CTA).
 - Regra exata do Instagram para avatar clonado do próprio criador.
 - Métrica própria: nenhum projeto tem dado de retençêo ainda — calibrar tudo isso depois de 10–20 shorts.

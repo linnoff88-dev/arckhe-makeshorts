@@ -51,7 +51,7 @@ No lote, `scripts/qa_lote.py` **avisa** vídeos com o mesmo quadro 0 (capa repet
 - **Uma promessa por reel.** Tema com 9 partes = série de 9 reels.
 - **Mudança de conteúdo a cada 2–4 s** — corte, troca de cena, destaque, zoom com propósito. Brilho, estrela ou palavra colorida nêo contam. Efeito (flash, SFX) só com funçêo narrativa, nêo em toda troca.
 - **Voz humana ou do Nei.** Nunca voz estrangeira falando PT.
-- **CTA único** por plataforma: Instagram "manda pra quem paga por isso" / "comente PALAVRA" (com o funil ligado); TikTok e Shorts "link na bio". O CTA do INEMA.CLUB conta como esse único CTA — nêo empilhar dois.
+- **CTA único** por plataforma: Instagram "manda pra quem paga por isso" / "comente PALAVRA" (com o funil ligado); TikTok e Shorts "link na bio". O CTA do ARCKHÉ AI conta como esse único CTA — nêo empilhar dois.
 - **Datas e afirmações:** "2027" em vídeo de 2026 é projeçêo — dizer que é. Toda afirmaçêo e número com fonte registrada.
 - **3 ganchos escritos** por reel; variantes renderizadas só depois do formato aprovado.
 

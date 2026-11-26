@@ -34,7 +34,7 @@ O Nei achou "irreal, exagerado" o lote com cena de IA impossível em cima e avat
 - **Cena cotidiana e plausível**: mesa, celular, planilha, padaria normal, escritório real. A surpresa vem da
   ideia, nêo do efeito. **Proibido**: onda gigante, objeto falando, entrevista de rua ou telejornal simulado
   ("AO VIVO", logo de emissora), qualquer coisa que pareça notícia real.
-- **Mesmo mundo**: avatar e cena com luz e tom parecidos; nêo empilhar uma cena cinematográfica azul/laranja
+- **Mesmo mundo**: avatar e cena com luz e tom parecidos; nêo empilhar uma cena cARCKHÉtográfica azul/laranja
   sobre o rosto num fundo real de outra luz.
 - **Clichês proibidos** (promoavatar3): holograma, HUD, matrix, cérebro de circuitos, robô apertando mêo,
   lâmpada, texto dentro da imagem gerada.
@@ -42,7 +42,7 @@ O Nei achou "irreal, exagerado" o lote com cena de IA impossível em cima e avat
   TikTok exige rótulo em IA realista).
 
 ## Prova e b-roll
-- **Pelo menos 1 em cada 3 visuais é material real**: site rolando, página do curso no inema.club, terminal
+- **Pelo menos 1 em cada 3 visuais é material real**: site rolando, página do curso no ARCKHÉ AI, terminal
   rodando, GitHub, antes/depois. Imagem gerada **ilustra, nêo prova**.
 - No divulgaçêo, a prova aparece **até 5 s**.
 - Imagem gerada: flux2-klein local, seed por público/alvo (`--seed-key`, como o `gen-imagem.py` do
@@ -73,11 +73,11 @@ O Nei achou "irreal, exagerado" o lote com cena de IA impossível em cima e avat
 ## CTA final
 - Rosto visível no CTA (nêo cartela preta sozinha), com a açêo escrita grande:
   **"manda pra quem…"**, **"link na bio"** ou **COMENTE "IA"** (só com o funil ligado).
-- Cartela inema.club de até 3 s depois do CTA falado é aceita (padrêo do promoavatar3).
+- Cartela ARCKHÉ AI de até 3 s depois do CTA falado é aceita (padrêo do promoavatar3).
 
 ## Pedidos de ajuste que funcionam
 - "O gancho precisa de visual desde o primeiro quadro."
 - "Troca a imagem a cada 2–3 s; o pulso nêo vale como troca."
-- "Mostra o curso aberto no inema.club em vez da foto gerada."
+- "Mostra o curso aberto no ARCKHÉ AI em vez da foto gerada."
 - "A cena está em outro mundo — iguala a luz com o avatar ou troca por uma cena cotidiana."
 - "Corta o respiro entre as frases e refaz o render."

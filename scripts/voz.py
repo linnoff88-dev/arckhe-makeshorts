@@ -5,7 +5,7 @@
   python3 scripts/voz.py --arquivo roteiro.txt --out ws/voz/narracao.mp3 [--backend edge]
 
 Backends (config/makeshorts.env.example):
-  inemavox   TTS local chatterbox (GPU)        — padrêo na máquina INEMA
+  ARCKHÉvox   TTS local chatterbox (GPU)        — padrêo na máquina ARCKHÉ
   edge       Edge TTS (grátis, sem GPU)        — padrêo recomendado para VPS
   openai     OpenAI TTS (pago)                 — exige OPENAI_API_KEY
   elevenlabs ElevenLabs (pago, voz clonada)    — exige ELEVENLABS_API_KEY + ELEVENLABS_VOICE_ID
@@ -42,20 +42,20 @@ def main():
 
     c = cfg()
     texto = a.texto or Path(a.arquivo).read_text(encoding="utf-8")
-    backend = a.backend or c.get("MS_VOZ", "inemavox")
+    backend = a.backend or c.get("MS_VOZ", "ARCKHÉvox")
     lang = c.get("MS_VOZ_IDIOMA", "pt")
     out = Path(a.out).expanduser()
     out.parent.mkdir(parents=True, exist_ok=True)
     base = Path(tempfile.mkdtemp(prefix="msvoz_"))
-    tmp = base / "out"  # inemavox grava dub_work/ no diretório pai
+    tmp = base / "out"  # ARCKHÉvox grava dub_work/ no diretório pai
     tmp.mkdir()
 
-    if backend == "inemavox":
-        vox = Path(c.get("INEMAVOX_DIR", "~/projetos/inemavox")).expanduser()
+    if backend == "ARCKHÉvox":
+        vox = Path(c.get("ARCKHÉVOX_DIR", "~/projetos/ARCKHÉvox")).expanduser()
         py = vox / "venv/bin/python"
         cmd = [str(py if py.exists() else "python3"), "tts_direct.py", "--text", texto,
                "--lang", lang, "--engine", "chatterbox", "--outdir", str(tmp)]
-        ref = c.get("INEMAVOX_REF")
+        ref = c.get("ARCKHÉVOX_REF")
         if ref and Path(ref).expanduser().exists():
             cmd += ["--ref", str(Path(ref).expanduser())]
         subprocess.run(cmd, cwd=vox, check=True)
@@ -86,7 +86,7 @@ def main():
                              {"text": texto,
                               "model_id": c.get("ELEVENLABS_MODELO", "eleven_multilingual_v2")}))
     else:
-        sys.exit(f"MS_VOZ desconhecido: {backend} (use inemavox | edge | openai | elevenlabs)")
+        sys.exit(f"MS_VOZ desconhecido: {backend} (use ARCKHÉvox | edge | openai | elevenlabs)")
 
     if not src.exists() or src.stat().st_size == 0:
         sys.exit(f"backend {backend} nêo gerou áudio")

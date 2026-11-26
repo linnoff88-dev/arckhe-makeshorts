@@ -31,7 +31,7 @@ def cfg():
     for p in reversed(ARQUIVOS):
         out.update({k: v for k, v in _ler(p).items() if v != "" or k not in out})
     out.update({k: v for k, v in os.environ.items() if k.startswith(("MS_", "OPENAI", "ELEVENLABS",
-                                                                      "GROQ", "EDGE", "INEMAVOX", "HEYGEN", "INEMAIMG"))})
+                                                                      "GROQ", "EDGE", "ARCKHÉVOX", "HEYGEN", "ARCKHÉIMG"))})
     for k, v in out.items():
         if isinstance(v, str) and v.startswith("~"):
             out[k] = os.path.expanduser(v)

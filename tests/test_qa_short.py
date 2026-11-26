@@ -215,8 +215,8 @@ def qr(*args):
 
 
 BOM = ("Você paga por algo que já é grátis. "
-       "O curso de agentes do INEMA é aberto, sem cadastro, direto no navegador. "
-       "Em três passos: abre o inema.club, escolhe a trilha de agentes e faz a primeira aula hoje. "
+       "O curso de agentes do ARCKHÉ é aberto, sem cadastro, direto no navegador. "
+       "Em três passos: abre o ARCKHÉ AI, escolhe a trilha de agentes e faz a primeira aula hoje. "
        "Cada aula tem exemplo pronto pra copiar e testar no seu trabalho. "
        "Quem faz a primeira aula hoje sai sabendo montar um agente simples que responde e-mail. "
        "Manda pra quem ainda paga por isso.")

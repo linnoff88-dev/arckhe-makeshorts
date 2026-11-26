@@ -1,14 +1,14 @@
 # Rodar numa VPS (sem GPU, sem voz local)
 
-O makeshorts foi pensado para a máquina INEMA (GPU + inemavox + flux local), mas **tudo que exige GPU
+O makeshorts foi pensado para a máquina ARCKHÉ (GPU + ARCKHÉvox + flux local), mas **tudo que exige GPU
 tem troca por API** — e a troca é **só configuraçêo**, no arquivo `.env`. Nenhum código muda.
 
 ## O que muda (e onde)
 
 | Etapa | Na máquina com GPU | Na VPS | Onde mudar |
 |---|---|---|---|
-| Voz | `MS_VOZ=inemavox` (chatterbox local) | `MS_VOZ=edge` (grátis) · `openai` · `elevenlabs` | `.env` → `MS_VOZ` + chave |
-| Transcriçêo | `MS_TRANSCRICAO=inemavox` (Whisper local) | `MS_TRANSCRICAO=groq` · `openai` | `.env` → `MS_TRANSCRICAO` + chave |
+| Voz | `MS_VOZ=ARCKHÉvox` (chatterbox local) | `MS_VOZ=edge` (grátis) · `openai` · `elevenlabs` | `.env` → `MS_VOZ` + chave |
+| Transcriçêo | `MS_TRANSCRICAO=ARCKHÉvox` (Whisper local) | `MS_TRANSCRICAO=groq` · `openai` | `.env` → `MS_TRANSCRICAO` + chave |
 | Imagem de apoio | `MS_IMAGEM=flux-local` | `MS_IMAGEM=nenhuma` (só b-roll real: site, GitHub, demo) | `.env` → `MS_IMAGEM` |
 | Avatar | HeyGen (já é API) | HeyGen | `.env` → `MS_AVATAR=heygen` + `HEYGEN_API_KEY` |
 | Ediçêo | HyperFrames (CPU + Chromium) | igual | — |
@@ -40,7 +40,7 @@ claude   # faça o login uma vez
 pip install --user edge-tts
 
 # 4. makeshorts
-git clone https://github.com/inematds/makeshorts.git && cd makeshorts
+git clone https://github.com/linnoff88-dev/makeshorts.git && cd makeshorts
 bash scripts/instalar.sh          # liga a skill e cria .env
 
 # 5. motor de ediçêo (HyperFrames, roda em CPU)

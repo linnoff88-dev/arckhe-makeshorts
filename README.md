@@ -8,7 +8,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![MakeShorts](guia/assets/banner.jpg)](https://inematds.github.io/makeshorts/guia/)
+[![MakeShorts](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 Do **tema** ao **short publicado** dentro do Claude Code: roteiro em 3 atos, voz ou avatar, b-roll real,
 ediêÂ§êÂ£o vertical 1080x1920, portêÂ£o de qualidade automêÂ¡tico, legenda com hashtags e agendamento nas redes,
@@ -16,7 +16,7 @@ e ainda o funil "comente PALAVRA" ê¢â â DM. Roda na mêÂ¡quina co
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/makeshorts/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ---
 
@@ -42,7 +42,7 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/makeshorts
 MakeShorts êÂ© uma **skill do Claude Code** (`/makeshorts`) com scripts de apoio que transforma um tema,
 um link ou um clipe gravado em short pronto para Reels, TikTok, YouTube Shorts e Kwai.
 
-- **Orquestra, nêÂ£o reinventa.** Usa as peêÂ§as que jêÂ¡ existem: HyperFrames para editar, inemavox para voz e
+- **Orquestra, nêÂ£o reinventa.** Usa as peêÂ§as que jêÂ¡ existem: HyperFrames para editar, ARCKHÉvox para voz e
   transcriêÂ§êÂ£o local, HeyGen para avatar, Metricool para agendar.
 - **FêÂ³rmula fixa, tema variêÂ¡vel.** Todo short segue gancho ê¢â â gancho secundêÂ¡rio ê¢â â entrega em 3 passos ê¢â â CTA.
 - **Qualidade medida.** Nada sai sem passar pelo `qa_short.py` (duraêÂ§êÂ£o, formato, loudness, gancho visual,
@@ -55,7 +55,7 @@ um link ou um clipe gravado em short pronto para Reels, TikTok, YouTube Shorts e
 tema / link / clipe
    ê¢ââ
    ê¢âÅê¢ââ¬ 1. ROTEIRO ........ 3 versêÂµes, ~75 palavras, fatos sêÂ³ de fonte oficial
-   ê¢âÅê¢ââ¬ 2. VOZ / ROSTO .... gravaêÂ§êÂ£o humana êÂ· voz (inemavox | edge | openai | elevenlabs) êÂ· avatar HeyGen
+   ê¢âÅê¢ââ¬ 2. VOZ / ROSTO .... gravaêÂ§êÂ£o humana êÂ· voz (ARCKHÉvox | edge | openai | elevenlabs) êÂ· avatar HeyGen
    ê¢âÅê¢ââ¬ 3. B-ROLL ......... site e GitHub rolando, demos oficiais (imagem gerada sêÂ³ se faltar)
    ê¢âÅê¢ââ¬ 4. EDIêâ¡êÆO ......... 1080x1920, visual em cima / rosto embaixo, legenda palavra a palavra, SFX
    ê¢âÅê¢ââ¬ 5. QA ............. qa_short.py ê¢â¬â reprova e volta se falhar
@@ -63,20 +63,20 @@ tema / link / clipe
    ê¢ââê¢ââ¬ 7. FUNIL .......... "Comenta IA" ê¢â â DM automêÂ¡tica com o link
 ```
 
-Skills que o makeshorts chama por nome (instaladas no ambiente INEMA):
+Skills que o makeshorts chama por nome (instaladas no ambiente ARCKHÉ):
 
 | Etapa | Skill / ferramenta |
 |---|---|
-| Refinar roteiro no tom INEMA | `roteirista-inema` |
+| Refinar roteiro no tom ARCKHÉ | `roteirista-ARCKHÉ` |
 | Avatar | `avatar-heygen-nei` ê¢â â `heygen-cli` |
 | Captura de site/GitHub | `agent-browser`, `website-intelligence` |
-| EdiêÂ§êÂ£o de fala 16:9 ê¢â â reel empilhado | `reel-edita-inema` |
-| EdiêÂ§êÂ£o de clipe vertical cru | `reel-edita-inematds` |
+| EdiêÂ§êÂ£o de fala 16:9 ê¢â â reel empilhado | `reel-edita-ARCKHÉ` |
+| EdiêÂ§êÂ£o de clipe vertical cru | `reel-edita-linnoff88-dev` |
 | ComposiêÂ§êÂ£o livre | `hyperframes` + `general-video` |
 | Legendas palavra a palavra | `embedded-captions` |
 | Agendamento | Metricool MCP |
 
-Fora do ambiente INEMA, o Claude Code segue os mesmos passos usando HyperFrames e ffmpeg direto.
+Fora do ambiente ARCKHÉ, o Claude Code segue os mesmos passos usando HyperFrames e ffmpeg direto.
 
 ## Estrutura do repositêÂ³rio
 
@@ -107,7 +107,7 @@ makeshorts/
 PrêÂ©-requisitos: **Claude Code** (assinatura), `ffmpeg`, `python3`, `node`/`npx`.
 
 ```bash
-git clone https://github.com/inematds/makeshorts.git
+git clone https://github.com/linnoff88-dev/makeshorts.git
 cd makeshorts
 bash scripts/instalar.sh --check   # sêÂ³ confere dependêÂªncias
 bash scripts/instalar.sh           # liga ~/.claude/skills/makeshorts e cria .env
@@ -126,13 +126,13 @@ Tudo em **um arquivo**: `.env` na raiz do repo (ou `~/.config/makeshorts/.env`).
 
 | VariêÂ¡vel | Valores | PadrêÂ£o |
 |---|---|---|
-| `MS_VOZ` | `inemavox` êÂ· `edge` êÂ· `openai` êÂ· `elevenlabs` | `inemavox` |
-| `MS_TRANSCRICAO` | `inemavox` êÂ· `groq` êÂ· `openai` | `inemavox` |
+| `MS_VOZ` | `ARCKHÉvox` êÂ· `edge` êÂ· `openai` êÂ· `elevenlabs` | `ARCKHÉvox` |
+| `MS_TRANSCRICAO` | `ARCKHÉvox` êÂ· `groq` êÂ· `openai` | `ARCKHÉvox` |
 | `MS_IMAGEM` | `flux-local` êÂ· `nenhuma` | `flux-local` |
 | `MS_AVATAR` | `heygen` êÂ· `nenhum` | `nenhum` |
 | `MS_PUBLICAR` | `metricool` êÂ· `manual` | `metricool` |
 | `MS_SAIDA` | pasta de saêÂ­da | `~/projetos/output/makeshorts` |
-| `INEMAVOX_REF` | .wav de referêÂªncia da voz clonada local | `nei.wav` (voz do Nei) |
+| `ARCKHÉVOX_REF` | .wav de referêÂªncia da voz clonada local | `nei.wav` (voz do Nei) |
 | `EDGE_VOZ` | voz Edge (`pt-BR-AntonioNeural`, `pt-BR-FranciscaNeural`ê¢â¬Â¦) | Antonio |
 | `OPENAI_TTS_MODELO` / `OPENAI_TTS_VOZ` | modelo e voz OpenAI | `gpt-4o-mini-tts` / `onyx` |
 | `ELEVENLABS_VOICE_ID` / `ELEVENLABS_MODELO` | sua voz clonada | ê¢â¬â / `eleven_multilingual_v2` |
@@ -209,12 +209,12 @@ sobre rosto, legibilidade) o Claude confere olhando 3 frames.
 
 ## Rodar numa VPS com APIs (sem voz local)
 
-Numa VPS nêÂ£o hêÂ¡ GPU nem inemavox. **Nada de cêÂ³digo muda ê¢â¬â sêÂ³ o `.env`:**
+Numa VPS nêÂ£o hêÂ¡ GPU nem ARCKHÉvox. **Nada de cêÂ³digo muda ê¢â¬â sêÂ³ o `.env`:**
 
 | Etapa | MêÂ¡quina com GPU | VPS | Onde mudar |
 |---|---|---|---|
-| Voz | `MS_VOZ=inemavox` | `MS_VOZ=edge` (grêÂ¡tis) êÂ· `openai` êÂ· `elevenlabs` | `.env` ê¢â â `MS_VOZ` + chave |
-| TranscriêÂ§êÂ£o | `MS_TRANSCRICAO=inemavox` | `MS_TRANSCRICAO=groq` êÂ· `openai` | `.env` ê¢â â `MS_TRANSCRICAO` + chave |
+| Voz | `MS_VOZ=ARCKHÉvox` | `MS_VOZ=edge` (grêÂ¡tis) êÂ· `openai` êÂ· `elevenlabs` | `.env` ê¢â â `MS_VOZ` + chave |
+| TranscriêÂ§êÂ£o | `MS_TRANSCRICAO=ARCKHÉvox` | `MS_TRANSCRICAO=groq` êÂ· `openai` | `.env` ê¢â â `MS_TRANSCRICAO` + chave |
 | Imagem | `MS_IMAGEM=flux-local` | `MS_IMAGEM=nenhuma` (b-roll real) | `.env` ê¢â â `MS_IMAGEM` |
 | Avatar | HeyGen | HeyGen | `MS_AVATAR=heygen` + `HEYGEN_API_KEY` |
 | EdiêÂ§êÂ£o / QA | HyperFrames + ffmpeg | igual (CPU) | ê¢â¬â |
@@ -257,11 +257,11 @@ O formato de saêÂ­da de `voz.py` segue a extensêÂ£o de `--out` (`.wav`
 | QA reprova loudness | êÂ¡udio fora de -14 LUFS | `ffmpeg -i in.mp4 -af loudnorm=I=-14:TP=-1.5:LRA=11 -c:v copy out.mp4` |
 | QA reprova gancho visual | tela preta no comeêÂ§o | cortar o inêÂ­cio ou pêÂ´r o b-roll no frame 0 |
 | Instagram recusa o post | mais de 5 hashtags | reduzir para 3ê¢â¬â5 |
-| `python: command not found` no inemavox | sem `python` no PATH | os scripts jêÂ¡ usam `inemavox/venv/bin/python` |
+| `python: command not found` no ARCKHÉvox | sem `python` no PATH | os scripts jêÂ¡ usam `ARCKHÉvox/venv/bin/python` |
 
 ---
 
-Projeto aberto e gratuito do **[INEMA.CLUB](https://inema.club)**.
+Projeto aberto e gratuito do **[ARCKHÉ AI](https://ARCKHÉ AI)**.
 
 ---
 

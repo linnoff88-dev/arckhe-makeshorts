@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MakeShorts — Fábrica de Shorts com IA</title>
 <meta name="description" content="Skill do Claude Code que transforma tema, link ou clipe em short publicado: roteiro, voz ou avatar, b-roll, ediçêo 9:16, QA e agendamento. Local ou em VPS com APIs.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/makeshorts/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/makeshorts/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/makeshorts/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -39,8 +39,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -103,9 +103,9 @@
   <a class="brand" href="#top"><span class="emoji">🎬</span> MakeShorts</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">O que é</a>
@@ -115,7 +115,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/makeshorts" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/makeshorts" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -128,7 +128,7 @@
       <p class="lead">Roteiro em 3 atos, voz ou avatar, b-roll real, ediçêo vertical, portêo de qualidade e agendamento nas redes — local com GPU ou numa VPS só com APIs.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
-        <a class="btn ghost" href="https://github.com/inematds/makeshorts" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/makeshorts" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
     <figure><img src="assets/banner.jpg" alt="Banner do MakeShorts: fábrica de shorts com IA"></figure>
@@ -140,7 +140,7 @@
   <h2>Uma fábrica de shorts dentro do Claude Code</h2>
   <p class="sub">MakeShorts é uma skill (<code>/makeshorts</code>) com scripts de apoio. Você entrega um tema, um link ou um clipe gravado; ela devolve o short editado, conferido e pronto para agendar.</p>
   <div class="grid g3">
-    <div class="card"><h3>🧩 Orquestra, nêo reinventa</h3><p>Chama o que já funciona: HyperFrames para editar, inemavox para voz e transcriçêo, HeyGen para avatar, Metricool para agendar.</p></div>
+    <div class="card"><h3>🧩 Orquestra, nêo reinventa</h3><p>Chama o que já funciona: HyperFrames para editar, ARCKHÉvox para voz e transcriçêo, HeyGen para avatar, Metricool para agendar.</p></div>
     <div class="card"><h3>📐 Fórmula fixa, tema variável</h3><p>Todo short segue gancho → gancho secundário → 3 passos → CTA. Três versões de roteiro para você escolher.</p></div>
     <div class="card"><h3>✅ Qualidade medida</h3><p>Nada sai sem passar pelo <code>qa_short.py</code>: duraçêo, formato 1080x1920, loudness, gancho visual, hashtags e CTA.</p></div>
   </div>
@@ -170,7 +170,7 @@
 <section id="pre"><div class="wrap">
   <span class="chip">Pré-requisitos</span>
   <h2>O que precisa estar na máquina</h2>
-  <p class="sub">O básico roda em qualquer Linux ou Mac. GPU e inemavox sêo opcionais: sem eles, troque os backends por API (veja <a href="#vps">VPS</a>).</p>
+  <p class="sub">O básico roda em qualquer Linux ou Mac. GPU e ARCKHÉvox sêo opcionais: sem eles, troque os backends por API (veja <a href="#vps">VPS</a>).</p>
   <div class="grid g3">
     <div class="card"><h3>Claude Code</h3><p>Pela assinatura. É onde a skill roda.</p><pre><span class="k">npm</span> i -g @anthropic-ai/claude-code</pre></div>
     <div class="card"><h3>ffmpeg + Python + Node</h3><p>Ediçêo, QA e o motor HyperFrames.</p><pre><span class="k">sudo apt</span> install -y ffmpeg python3 nodejs</pre></div>
@@ -186,7 +186,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Clone e instale</h3>
     <p>O instalador confere dependências, liga a skill em <code>~/.claude/skills/makeshorts</code> (symlink) e cria o <code>.env</code>.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/makeshorts.git</span> && cd makeshorts
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/makeshorts.git</span> && cd makeshorts
 <span class="k">bash</span> scripts/instalar.sh --check   <span class="c"># só confere</span>
 <span class="k">bash</span> scripts/instalar.sh           <span class="c"># instala a skill + cria .env</span></pre>
   </div></div>
@@ -194,8 +194,8 @@
   <div class="step"><div class="b">2</div><div>
     <h3>Escolha os backends no <code>.env</code></h3>
     <p>Uma linha por etapa. Na máquina com GPU fica tudo local; em outro lugar, troque por API.</p>
-<pre><span class="k">MS_VOZ</span>=inemavox          <span class="c"># inemavox | edge | openai | elevenlabs</span>
-<span class="k">MS_TRANSCRICAO</span>=inemavox  <span class="c"># inemavox | groq | openai</span>
+<pre><span class="k">MS_VOZ</span>=ARCKHÉvox          <span class="c"># ARCKHÉvox | edge | openai | elevenlabs</span>
+<span class="k">MS_TRANSCRICAO</span>=ARCKHÉvox  <span class="c"># ARCKHÉvox | groq | openai</span>
 <span class="k">MS_IMAGEM</span>=flux-local     <span class="c"># flux-local | nenhuma</span>
 <span class="k">MS_AVATAR</span>=nenhum         <span class="c"># heygen | nenhum</span>
 <span class="k">MS_PUBLICAR</span>=metricool   <span class="c"># metricool | manual</span></pre>
@@ -234,7 +234,7 @@ RESULTADO: APROVADO</span></pre>
   <h2>Sem GPU, sem voz local: só muda o <code>.env</code></h2>
   <p class="sub">Nenhum código muda. Os scripts <code>voz.py</code> e <code>transcreve.py</code> leem o backend do <code>.env</code> e chamam a API certa.</p>
   <div class="grid g2">
-    <div class="card"><h3>🖥️ Máquina com GPU</h3><p>Voz: <code>inemavox</code> (chatterbox, voz clonada local) · Transcriçêo: <code>inemavox</code> (Whisper large-v3) · Imagem: <code>flux-local</code>.</p></div>
+    <div class="card"><h3>🖥️ Máquina com GPU</h3><p>Voz: <code>ARCKHÉvox</code> (chatterbox, voz clonada local) · Transcriçêo: <code>ARCKHÉvox</code> (Whisper large-v3) · Imagem: <code>flux-local</code>.</p></div>
     <div class="card"><h3>☁️ VPS</h3><p>Voz: <code>edge</code> (grátis), <code>openai</code> ou <code>elevenlabs</code> (sua voz clonada) · Transcriçêo: <code>groq</code> ou <code>openai</code> · Imagem: <code>nenhuma</code> (b-roll real).</p></div>
   </div>
 <pre style="margin-top:18px"><span class="c"># .env típico de VPS</span>
@@ -247,7 +247,7 @@ RESULTADO: APROVADO</span></pre>
 <span class="c"># testar cada peça</span>
 <span class="k">python3</span> scripts/voz.py --texto <span class="s">"Teste de voz."</span> --out /tmp/t.mp3
 <span class="k">python3</span> scripts/transcreve.py --in /tmp/t.mp3 --outdir /tmp/tr</pre>
-  <p class="sub" style="margin-top:14px">Instalaçêo completa no Ubuntu, custos de referência e uso com tmux: <a href="https://github.com/inematds/makeshorts/blob/main/docs/vps.md" target="_blank" rel="noopener">docs/vps.md</a>.</p>
+  <p class="sub" style="margin-top:14px">Instalaçêo completa no Ubuntu, custos de referência e uso com tmux: <a href="https://github.com/linnoff88-dev/makeshorts/blob/main/docs/vps.md" target="_blank" rel="noopener">docs/vps.md</a>.</p>
 </div></section>
 
 <section id="exemplos"><div class="wrap">
@@ -273,10 +273,10 @@ RESULTADO: APROVADO</span></pre>
 
 <footer>
   <div class="wrap">
-    <div class="pill">Claude Code</div><div class="pill">HyperFrames</div><div class="pill">ffmpeg</div><div class="pill">inemavox</div><div class="pill">Metricool</div>
+    <div class="pill">Claude Code</div><div class="pill">HyperFrames</div><div class="pill">ffmpeg</div><div class="pill">ARCKHÉvox</div><div class="pill">Metricool</div>
     <p style="margin-top:18px">MakeShorts · projeto aberto e gratuito ·
-      <a href="https://github.com/inematds/makeshorts">inematds/makeshorts</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/makeshorts">linnoff88-dev/makeshorts</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

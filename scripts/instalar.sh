@@ -10,7 +10,7 @@ echo "Dependências:"
 for b in ffmpeg ffprobe python3 node npx; do command -v "$b" >/dev/null && ok "$b" || no "$b ausente"; done
 command -v claude >/dev/null && ok "claude (Claude Code)" || no "Claude Code ausente — npm i -g @anthropic-ai/claude-code"
 command -v edge-tts >/dev/null && ok "edge-tts (voz sem GPU)" || no "edge-tts ausente (opcional) — pip install edge-tts"
-[ -d "$HOME/projetos/inemavox" ] && ok "inemavox (voz/transcriçêo local)" || no "inemavox ausente → use MS_VOZ=edge|openai|elevenlabs e MS_TRANSCRICAO=groq|openai"
+[ -d "$HOME/projetos/ARCKHÉvox" ] && ok "ARCKHÉvox (voz/transcriçêo local)" || no "ARCKHÉvox ausente → use MS_VOZ=edge|openai|elevenlabs e MS_TRANSCRICAO=groq|openai"
 command -v nvidia-smi >/dev/null && ok "GPU NVIDIA" || no "sem GPU → modo VPS (backends por API)"
 [ "${1:-}" = "--check" ] && exit 0
 

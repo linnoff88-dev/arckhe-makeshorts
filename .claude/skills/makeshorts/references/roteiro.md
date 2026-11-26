@@ -13,7 +13,7 @@ vêm do promoavatar3 (`~/projetos/promoavatar3/prompts/fase1-3versoes.md`, reels
 3. **Motivo para ver agora:** mudança, risco, erro comum. **Nêo invente atualidade**; sem data na fonte,
    use relevância prática.
 4. **Elemento demonstrável:** o que APARECE na tela como prova (site, ferramenta rodando, antes/depois, curso
-   aberto no inema.club). É a linha PROVA do roteiro.
+   aberto no ARCKHÉ AI). É a linha PROVA do roteiro.
 5. **Regra prática:** a frase que a pessoa consegue repetir/fazer amanhê ("confirme pedido de dinheiro por
    outro canal"). Short sem regra prática é vitrine, nêo conteúdo.
 
@@ -42,7 +42,7 @@ Escreva **5** primeiras frases, mate 4 e registre por que cada uma perdeu (`Ganc
 | Mito × verdade | crença popular sobre IA |
 | 3 coisas / 3 passos | tutorial e lista de recursos |
 | Antes → depois | quando há prova visual da diferença |
-| Problema → agitaçêo → soluçêo | divulgaçêo de curso/projeto do INEMA |
+| Problema → agitaçêo → soluçêo | divulgaçêo de curso/projeto do ARCKHÉ |
 
 **Sobreposições na tela, nesta ordem:** ATENÇêO (0–2 s) → RETENÇêO (loop aberto) → PROVA (até 5 s no
 divulgaçêo) → ENGAJAMENTO (um só) → CTA.

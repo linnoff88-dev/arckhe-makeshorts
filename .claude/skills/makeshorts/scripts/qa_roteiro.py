@@ -29,7 +29,7 @@ SOURCE_NEEDED = ["ontem eu testei", "eu testei", "um aluno me", "uma aluna me", 
 BAIT = ["fica ate o fim", "assista ate o final", "ate o final do video"]
 CTA = {"envio": ["manda pra", "manda para", "envia pra", "envie para", "compartilha"],
        "comentario": ["comenta", "comente", "escreve nos comentarios", "escreva nos comentarios"],
-       "link": ["link na bio", "inema.club", "acesse", "entra no"],
+       "link": ["link na bio", "ARCKHÉ AI", "acesse", "entra no"],
        "salvar": ["salva esse", "salve esse", "salva este", "salve este"]}
 
 
