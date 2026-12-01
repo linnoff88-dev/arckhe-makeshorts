@@ -75,8 +75,8 @@ Fuera del entorno ARCKHÉ, Claude Code sigue los mismos pasos usando HyperFrames
 ## Estructura del repositorio
 
 ```
-makeshorts/
-├── .claude/skills/makeshorts/        ← la skill
+arckhe-makeshorts/
+├── .claude/skills/arckhe-makeshorts/        ← la skill
 │   ├── SKILL.md                      orquestador (modos, pipeline, reglas)
 │   ├── references/
 │   │   ├── roteiro.md                fórmula de 3 actos + bancos de ganchos
@@ -114,9 +114,9 @@ Para usarla solo en este proyecto, sin instalarla globalmente, basta con abrir C
 
 ## Configuración (backends)
 
-Todo en **un archivo**: `.env` en la raíz del repo (o `~/.config/makeshorts/.env`). Modelo comentado en
+Todo en **un archivo**: `.env` en la raíz del repo (o `~/.config/arckhe-makeshorts/.env`). Modelo comentado en
 `config/makeshorts.env.example`. Orden de lectura: variables exportadas → `.env` del repo →
-`~/.config/makeshorts/.env` → valores por defecto.
+`~/.config/arckhe-makeshorts/.env` → valores por defecto.
 
 | Variable | Valores | Por defecto |
 |---|---|---|
@@ -162,19 +162,19 @@ Sin la skill, usa los prompts de [`prompts/README.md`](prompts/README.md) (en po
 | CTA | 28–32 s | `Comenta "IA" y te mando el enlace` |
 
 ~75 palabras, lenguaje sencillo, una idea por short, datos solo de fuente oficial, **3 versiones** para
-elegir. Detalles y bancos de ganchos: [`references/roteiro.md`](.claude/skills/makeshorts/references/roteiro.md) (en portugués).
+elegir. Detalles y bancos de ganchos: [`references/roteiro.md`](.claude/skills/arckhe-makeshorts/references/roteiro.md) (en portugués).
 
 ## Especificación visual
 
 1080x1920 · ≤ 59 s (ideal 25–45) · visual desde el frame 0 · pantalla dividida (tema arriba, rostro abajo) ·
 subtítulos de 1–3 palabras en píldora oscura con palabra clave ámbar · punch-in + flash en cada cambio ·
 SFX cortos, sin música · texto lejos del borde inferior y nunca sobre el rostro · audio en -14 LUFS ·
-CTA con el rostro visible. Completo: [`references/spec-visual.md`](.claude/skills/makeshorts/references/spec-visual.md) (en portugués).
+CTA con el rostro visible. Completo: [`references/spec-visual.md`](.claude/skills/arckhe-makeshorts/references/spec-visual.md) (en portugués).
 
 ## Control de QA
 
 ```bash
-python3 .claude/skills/makeshorts/scripts/qa_short.py final.mp4 --caption legenda.txt
+python3 .claude/skills/arckhe-makeshorts/scripts/qa_short.py final.mp4 --caption legenda.txt
 ```
 
 ```
@@ -197,9 +197,9 @@ sobre el rostro, legibilidad) Claude lo revisa mirando 3 frames.
   más que eso), específicos y variados. Etiqueta de IA activada cuando hay avatar o voz sintética.
 - **Programación:** Metricool MCP (`getBrandSettings` → `getBestTimeToPostByNetwork` →
   `createScheduledPostForReview` / `createScheduledPost`). Siempre con tu confirmación previa.
-  Detalles: [`references/publicar.md`](.claude/skills/makeshorts/references/publicar.md) (en portugués).
+  Detalles: [`references/publicar.md`](.claude/skills/arckhe-makeshorts/references/publicar.md) (en portugués).
 - **Embudo:** "Comenta IA" → respuesta pública → DM con botón → enlace. Configuración en ManyChat paso a
-  paso: [`references/funil-dm.md`](.claude/skills/makeshorts/references/funil-dm.md) (en portugués).
+  paso: [`references/funil-dm.md`](.claude/skills/arckhe-makeshorts/references/funil-dm.md) (en portugués).
 
 ## Correr en un VPS con APIs (sin voz local)
 
@@ -235,10 +235,10 @@ Instalación completa en Ubuntu, costos de referencia y uso con `tmux`: **[`docs
 | `scripts/instalar.sh [--check]` | revisa dependencias; enlaza la skill; crea `.env` |
 | `scripts/voz.py --texto "…" \| --arquivo f.txt --out saida.wav [--backend edge]` | narración |
 | `scripts/transcreve.py --in audio.wav --outdir pasta [--backend groq]` | `transcript.json` + `.txt` |
-| `.claude/skills/makeshorts/scripts/qa_short.py video.mp4 [--caption f.txt] [--json]` | control de QA |
-| `.claude/skills/makeshorts/scripts/qa_roteiro.py v*.md [--profile divulgacao] [--keyword x]` | control del guion (gancho ≤ 9 palabras, apertura, palabra clave, testimonio, frase repetida) |
-| `.claude/skills/makeshorts/scripts/legendas_palavras.py palabras.json --out f.json [--srt f.srt]` | corrige subtítulos palabra por palabra (orden, duración ≤ 0) y genera SRT de 1–3 palabras |
-| `.claude/skills/makeshorts/scripts/qa_lote.py v1.mp4 v2.mp4 …` | lote: avisa portada (cuadro 0) repetida |
+| `.claude/skills/arckhe-makeshorts/scripts/qa_short.py video.mp4 [--caption f.txt] [--json]` | control de QA |
+| `.claude/skills/arckhe-makeshorts/scripts/qa_roteiro.py v*.md [--profile divulgacao] [--keyword x]` | control del guion (gancho ≤ 9 palabras, apertura, palabra clave, testimonio, frase repetida) |
+| `.claude/skills/arckhe-makeshorts/scripts/legendas_palavras.py palabras.json --out f.json [--srt f.srt]` | corrige subtítulos palabra por palabra (orden, duración ≤ 0) y genera SRT de 1–3 palabras |
+| `.claude/skills/arckhe-makeshorts/scripts/qa_lote.py v1.mp4 v2.mp4 …` | lote: avisa portada (cuadro 0) repetida |
 
 El formato de salida de `voz.py` sigue la extensión de `--out` (`.wav`, `.mp3`…).
 

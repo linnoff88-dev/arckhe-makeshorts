@@ -1,8 +1,8 @@
 ï»¿# ê°Å¸Å½Â¬ MakeShorts ê¢â¬â FêÂ¡brica de Shorts com IA
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -81,8 +81,8 @@ Fora do ambiente ARCKHÉ, o Claude Code segue os mesmos passos usando HyperFrame
 ## Estrutura do repositêÂ³rio
 
 ```
-makeshorts/
-ê¢âÅê¢ââ¬ê¢ââ¬ .claude/skills/makeshorts/        ê¢â Â a skill
+arckhe-makeshorts/
+ê¢âÅê¢ââ¬ê¢ââ¬ .claude/skills/arckhe-makeshorts/        ê¢â Â a skill
 ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ SKILL.md                      orquestrador (modos, pipeline, regras)
 ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ references/
 ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ roteiro.md                fêÂ³rmula 3 atos + bancos de gancho
@@ -120,9 +120,9 @@ Para usar sêÂ³ neste projeto, sem instalar globalmente, basta abrir o Claud
 
 ## ConfiguraêÂ§êÂ£o (backends)
 
-Tudo em **um arquivo**: `.env` na raiz do repo (ou `~/.config/makeshorts/.env`). Modelo comentado em
+Tudo em **um arquivo**: `.env` na raiz do repo (ou `~/.config/arckhe-makeshorts/.env`). Modelo comentado em
 `config/makeshorts.env.example`. Ordem de leitura: variêÂ¡veis exportadas ê¢â â `.env` do repo ê¢â â
-`~/.config/makeshorts/.env` ê¢â â defaults.
+`~/.config/arckhe-makeshorts/.env` ê¢â â defaults.
 
 | VariêÂ¡vel | Valores | PadrêÂ£o |
 |---|---|---|
@@ -168,19 +168,19 @@ Sem a skill, use os prompts de [`prompts/README.md`](prompts/README.md).
 | CTA | 28ê¢â¬â32 s | `Comenta "IA" que eu te mando o link` |
 
 ~75 palavras, linguagem simples, uma ideia por short, fatos sêÂ³ de fonte oficial, **3 versêÂµes** para
-escolher. Detalhes e bancos de gancho: [`references/roteiro.md`](.claude/skills/makeshorts/references/roteiro.md).
+escolher. Detalhes e bancos de gancho: [`references/roteiro.md`](.claude/skills/arckhe-makeshorts/references/roteiro.md).
 
 ## EspecificaêÂ§êÂ£o visual
 
 1080x1920 êÂ· ê¢â°Â¤ 59 s (ideal 25ê¢â¬â45) êÂ· visual desde o frame 0 êÂ· tela dividida (tema em cima, rosto embaixo) êÂ·
 legendas de 1ê¢â¬â3 palavras em pêÂ­lula escura com palavra-chave êÂ¢mbar êÂ· punch-in + flash por troca êÂ·
 SFX curtos, sem mêÂºsica êÂ· texto fora da borda de baixo e nunca sobre o rosto êÂ· êÂ¡udio em -14 LUFS êÂ·
-CTA com o rosto visêÂ­vel. Completo: [`references/spec-visual.md`](.claude/skills/makeshorts/references/spec-visual.md).
+CTA com o rosto visêÂ­vel. Completo: [`references/spec-visual.md`](.claude/skills/arckhe-makeshorts/references/spec-visual.md).
 
 ## PortêÂ£o de QA
 
 ```bash
-python3 .claude/skills/makeshorts/scripts/qa_short.py final.mp4 --caption legenda.txt
+python3 .claude/skills/arckhe-makeshorts/scripts/qa_short.py final.mp4 --caption legenda.txt
 ```
 
 ```
@@ -203,9 +203,9 @@ sobre rosto, legibilidade) o Claude confere olhando 3 frames.
   disso), especêÂ­ficas e variadas. RêÂ³tulo de IA ligado quando hêÂ¡ avatar ou voz sintêÂ©tica.
 - **Agendamento:** Metricool MCP (`getBrandSettings` ê¢â â `getBestTimeToPostByNetwork` ê¢â â
   `createScheduledPostForReview` / `createScheduledPost`). Sempre com sua confirmaêÂ§êÂ£o antes.
-  Detalhes: [`references/publicar.md`](.claude/skills/makeshorts/references/publicar.md).
+  Detalhes: [`references/publicar.md`](.claude/skills/arckhe-makeshorts/references/publicar.md).
 - **Funil:** "Comenta IA" ê¢â â resposta pêÂºblica ê¢â â DM com botêÂ£o ê¢â â link. ConfiguraêÂ§êÂ£o no ManyChat passo a
-  passo: [`references/funil-dm.md`](.claude/skills/makeshorts/references/funil-dm.md).
+  passo: [`references/funil-dm.md`](.claude/skills/arckhe-makeshorts/references/funil-dm.md).
 
 ## Rodar numa VPS com APIs (sem voz local)
 
@@ -241,10 +241,10 @@ InstalaêÂ§êÂ£o completa no Ubuntu, custos de referêÂªncia e uso c
 | `scripts/instalar.sh [--check]` | checa dependêÂªncias; liga a skill; cria `.env` |
 | `scripts/voz.py --texto "ê¢â¬Â¦" \| --arquivo f.txt --out saida.wav [--backend edge]` | narraêÂ§êÂ£o |
 | `scripts/transcreve.py --in audio.wav --outdir pasta [--backend groq]` | `transcript.json` + `.txt` |
-| `.claude/skills/makeshorts/scripts/qa_short.py video.mp4 [--caption f.txt] [--json]` | portêÂ£o de QA |
-| `.claude/skills/makeshorts/scripts/qa_roteiro.py v*.md [--profile divulgacao] [--keyword x]` | portêÂ£o do roteiro (gancho ê¢â°Â¤ 9 palavras, abertura, palavra-chave, depoimento, frase repetida) |
-| `.claude/skills/makeshorts/scripts/legendas_palavras.py palavras.json --out f.json [--srt f.srt]` | corrige legenda palavra a palavra (ordem, duraêÂ§êÂ£o ê¢â°Â¤ 0) e gera SRT de 1ê¢â¬â3 palavras |
-| `.claude/skills/makeshorts/scripts/qa_lote.py v1.mp4 v2.mp4 ê¢â¬Â¦` | lote: avisa capa (quadro 0) repetida |
+| `.claude/skills/arckhe-makeshorts/scripts/qa_short.py video.mp4 [--caption f.txt] [--json]` | portêÂ£o de QA |
+| `.claude/skills/arckhe-makeshorts/scripts/qa_roteiro.py v*.md [--profile divulgacao] [--keyword x]` | portêÂ£o do roteiro (gancho ê¢â°Â¤ 9 palavras, abertura, palavra-chave, depoimento, frase repetida) |
+| `.claude/skills/arckhe-makeshorts/scripts/legendas_palavras.py palavras.json --out f.json [--srt f.srt]` | corrige legenda palavra a palavra (ordem, duraêÂ§êÂ£o ê¢â°Â¤ 0) e gera SRT de 1ê¢â¬â3 palavras |
+| `.claude/skills/arckhe-makeshorts/scripts/qa_lote.py v1.mp4 v2.mp4 ê¢â¬Â¦` | lote: avisa capa (quadro 0) repetida |
 
 O formato de saêÂ­da de `voz.py` segue a extensêÂ£o de `--out` (`.wav`, `.mp3`ê¢â¬Â¦).
 
@@ -266,6 +266,6 @@ Projeto aberto e gratuito do **[ARCKHÉ AI](https://ARCKHÉ AI)**.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

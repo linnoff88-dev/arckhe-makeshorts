@@ -3,7 +3,7 @@
 Ordem (o primeiro que existir vence para cada chave):
   1. variáveis de ambiente já exportadas
   2. .env na raiz do repo
-  3. ~/.config/makeshorts/.env
+  3. ~/.config/arckhe-makeshorts/.env
   4. config/makeshorts.env.example (defaults)
 """
 import os
@@ -11,7 +11,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 ARQUIVOS = [REPO / ".env",
-            Path.home() / ".config/makeshorts/.env",
+            Path.home() / ".config/arckhe-makeshorts/.env",
             REPO / "config/makeshorts.env.example"]
 
 

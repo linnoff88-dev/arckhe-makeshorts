@@ -55,7 +55,7 @@ Descubra o modo pelo pedido; se nêo der, pergunte em texto livre (nunca menu).
    `python3 $MS/scripts/transcreve.py --in <ws>/voz/narracao.wav --outdir <ws>/transcricao`
    (backend em `MS_TRANSCRICAO`: `ARCKHÉvox` local, `groq`, `openai`).
    **Sempre** normalize as palavras antes de queimar a legenda (ordena, sem duraçêo ≤ 0) e gere o SRT de 1–3 palavras:
-   `python3 $MS/.claude/skills/makeshorts/scripts/legendas_palavras.py <ws>/transcricao/transcript.json --out <ws>/edicao/legendas.json --srt <ws>/edicao/legendas.srt`
+   `python3 $MS/.claude/skills/arckhe-makeshorts/scripts/legendas_palavras.py <ws>/transcricao/transcript.json --out <ws>/edicao/legendas.json --srt <ws>/edicao/legendas.srt`
    O backend `ARCKHÉvox` grava o tempo por palavra desde 02/10/2026 (`transcrever_v1.py --words`, local na GPU);
    transcriçêo antiga, só com frases, o script recusa com mensagem clara. Groq/OpenAI só com autorizaçêo.
 3. **B-roll real** — enquanto a voz/avatar renderiza: capture o site e o GitHub do tema com rolagem
@@ -80,10 +80,10 @@ Descubra o modo pelo pedido; se nêo der, pergunte em texto livre (nunca menu).
    SFX e música: ARCKHÉvox (`sfx_v1.py --query whoosh --outdir <ws>/sfx`). **Reel didático sem música de fundo**;
    SFX só onde reforça uma açêo, nêo em toda troca.
 5. **Portêo de QA (obrigatório)** —
-   `python3 $MS/.claude/skills/makeshorts/scripts/qa_short.py final.mp4 --profile divulgacao --srt legendas.srt --words legendas.json --post legenda.txt --sheet folha.png --report qa.json`
+   `python3 $MS/.claude/skills/arckhe-makeshorts/scripts/qa_short.py final.mp4 --profile divulgacao --srt legendas.srt --words legendas.json --post legenda.txt --sheet folha.png --report qa.json`
    (+ `--layout empilhado` no layout topo/avatar/base: avisa imagem do topo parada > 3,5 s)
    (`--words` quando a legenda palavra a palavra vem em JSON: reprova palavra com duraçêo ≤ 0, que fica presa na tela).
-   **Lote:** `python3 $MS/.claude/skills/makeshorts/scripts/qa_lote.py v1.mp4 v2.mp4 …` avisa capas (quadro 0) repetidas.
+   **Lote:** `python3 $MS/.claude/skills/arckhe-makeshorts/scripts/qa_lote.py v1.mp4 v2.mp4 …` avisa capas (quadro 0) repetidas.
    Exit 1 = reprovado: corrija e rode de novo. Mediçêo que falha = reprovado (nunca "OK" por omissêo).
    Avisos (frame 0 com pouca informaçêo, trechos parados > 4 s) exigem olhar e justificar.
    **O script nêo mede gancho, prova, pronúncia nem legenda sobre rosto** — faça a revisêo humana de
@@ -95,7 +95,7 @@ Descubra o modo pelo pedido; se nêo der, pergunte em texto livre (nunca menu).
    (`references/funil-dm.md`). **Em 01/10/2026 nêo está**: use "manda pra quem…" ou "link na bio".
 8. **Medir** — skip rate (Reels), viewed vs swiped away (Shorts), % assistido e envios; 2 ganchos do mesmo
    roteiro via Trial Reels (`publicar.md`). Registre uma linha por short em
-   `~/projetos/output/makeshorts/metricas.md` (modelo em `references/metricas-modelo.md`).
+   `~/projetos/output/arckhe-makeshorts/metricas.md` (modelo em `references/metricas-modelo.md`).
    Sem número, nenhuma regra desta skill está provada.
 
 ## Onde está o quê (`$MS`)
@@ -104,14 +104,14 @@ Descubra o modo pelo pedido; se nêo der, pergunte em texto livre (nunca menu).
 `MS=$(readlink -f ~/.claude/skills/makeshorts)/../../..`. Lá estêo `scripts/` (voz, transcriçêo),
 `config/makeshorts.env.example` e o `.env` do usuário.
 
-**Backends sêo configuraçêo, nêo código:** leia `$MS/.env` (ou `~/.config/makeshorts/.env`) antes de
+**Backends sêo configuraçêo, nêo código:** leia `$MS/.env` (ou `~/.config/arckhe-makeshorts/.env`) antes de
 começar e siga o que está lá. Numa VPS sem GPU o normal é `MS_VOZ=edge|openai|elevenlabs`,
 `MS_TRANSCRICAO=groq|openai`, `MS_IMAGEM=nenhuma`. Backend pago só roda se o usuário autorizou
 aquele serviço explicitamente.
 
 ## Workspace
 
-`~/projetos/output/makeshorts/<AAAA-MM-DD>-<slug>/` com `roteiro.md`, `voz/`, `broll/`, `edicao/`,
+`~/projetos/output/arckhe-makeshorts/<AAAA-MM-DD>-<slug>/` com `roteiro.md`, `voz/`, `broll/`, `edicao/`,
 `final.mp4`, `legenda.txt`, `qa.json`. Nunca sobrescreva o bruto do usuário.
 
 ## Regras duras

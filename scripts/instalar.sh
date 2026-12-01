@@ -21,7 +21,7 @@ fi
 ln -sfn "$MS/.claude/skills/makeshorts" "$HOME/.claude/skills/makeshorts"
 ok "skill ligada: ~/.claude/skills/makeshorts → $MS/.claude/skills/makeshorts"
 
-if [ ! -f "$MS/.env" ] && [ ! -f "$HOME/.config/makeshorts/.env" ]; then
+if [ ! -f "$MS/.env" ] && [ ! -f "$HOME/.config/arckhe-makeshorts/.env" ]; then
   cp "$MS/config/makeshorts.env.example" "$MS/.env"
   ok "criado $MS/.env (edite os backends e chaves)"
 fi

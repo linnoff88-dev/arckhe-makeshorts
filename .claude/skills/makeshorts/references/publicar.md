@@ -62,4 +62,4 @@ Os números que decidem (calibrar com o histórico próprio depois de 10–20 sh
 - **Envios/compartilhamentos** e salvamentos; cliques para o ARCKHÉ AI.
 
 Uma vez por semana: `getAnalyticsDataByMetrics` → quais ganchos/temas performaram → fazer mais
-daquilo. Anotar em `~/projetos/output/makeshorts/metricas.md` (tema, gancho, views, comentários).
+daquilo. Anotar em `~/projetos/output/arckhe-makeshorts/metricas.md` (tema, gancho, views, comentários).

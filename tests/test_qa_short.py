@@ -3,7 +3,7 @@ Rodar: python3 -m pytest tests/ -q   (ou python3 tests/test_qa_short.py)"""
 import json, subprocess, sys, tempfile
 from pathlib import Path
 
-QA = Path(__file__).resolve().parents[1] / ".claude/skills/makeshorts/scripts/qa_short.py"
+QA = Path(__file__).resolve().parents[1] / ".claude/skills/arckhe-makeshorts/scripts/qa_short.py"
 TMP = Path(tempfile.mkdtemp(prefix="qa-short-"))
 
 
@@ -136,7 +136,7 @@ def test_srt_invertido_ou_malformado_falha():
     assert code == 1 and c["legendas (estrutura)"] == "FALHA", c
 
 
-LOTE = Path(__file__).resolve().parents[1] / ".claude/skills/makeshorts/scripts/qa_lote.py"
+LOTE = Path(__file__).resolve().parents[1] / ".claude/skills/arckhe-makeshorts/scripts/qa_lote.py"
 
 
 def lote(*videos):
@@ -158,7 +158,7 @@ def test_lote_sem_repeticao():
 
 # --- 1.2.0: faixa do topo (layout empilhado), legendas_palavras.py, qa_roteiro.py ---
 
-SCRIPTS = Path(__file__).resolve().parents[1] / ".claude/skills/makeshorts/scripts"
+SCRIPTS = Path(__file__).resolve().parents[1] / ".claude/skills/arckhe-makeshorts/scripts"
 
 
 def cores(name, cores_, seg):

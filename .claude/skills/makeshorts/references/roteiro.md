@@ -86,7 +86,7 @@ divulgaçêo) → ENGAJAMENTO (um só) → CTA.
 > 4. Para cada versêo: título do post (benefício, ≤ 40 caracteres, com a palavra-chave), CTA e palavra-chave.
 > 5. Grave cada versêo em `<workspace>/roteiro/v1.md`, `v2.md`, `v3.md`, com a fala sob `### FALA` (formato do
 >    promoavatar3; sobreposições sob `### SOBREPOSIÇÕES`) e rode o portêo mecânico:
->    `python3 $MS/.claude/skills/makeshorts/scripts/qa_roteiro.py <ws>/roteiro/v*.md --profile divulgacao --keyword <palavra>`
+>    `python3 $MS/.claude/skills/arckhe-makeshorts/scripts/qa_roteiro.py <ws>/roteiro/v*.md --profile divulgacao --keyword <palavra>`
 >    — gancho > 9 palavras, abertura proibida ou palavra-chave tardia reprovam; depoimento/bastidor e frase
 >    repetida entre versões pedem revisêo.
 > 6. Diga qual você gravaria e por quê. **Mostre as 3 ao Nei e deixe ele escolher.**

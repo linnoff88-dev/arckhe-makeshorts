@@ -1,4 +1,4 @@
-# Modelo do registro de métricas (`~/projetos/output/makeshorts/metricas.md`)
+# Modelo do registro de métricas (`~/projetos/output/arckhe-makeshorts/metricas.md`)
 
 Uma linha por short e por plataforma, preenchida 48–72 h depois de publicar (Trial Reel: depois das 72 h).
 Os números vêm do painel da plataforma ou do Metricool (`getAnalyticsDataByMetrics` — chamada de API: só com

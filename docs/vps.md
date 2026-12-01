@@ -16,7 +16,7 @@ tem troca por API** — e a troca é **só configuraçêo**, no arquivo `.env`. 
 | Publicaçêo | Metricool MCP | igual | conector no Claude |
 
 Scripts que leem essa configuraçêo: `scripts/voz.py`, `scripts/transcreve.py`.
-Ordem de leitura: variáveis exportadas → `.env` do repo → `~/.config/makeshorts/.env` → defaults.
+Ordem de leitura: variáveis exportadas → `.env` do repo → `~/.config/arckhe-makeshorts/.env` → defaults.
 
 ### Custo aproximado por short de 30 s (referência, confira os preços atuais)
 - **Edge TTS:** grátis (serviço online da Microsoft, sem chave; vozes fixas, sem clonagem).
@@ -72,7 +72,7 @@ ELEVENLABS_VOICE_ID=...      # id da sua voz clonada no painel da ElevenLabs
 ```bash
 python3 scripts/voz.py --texto "Teste de voz do makeshorts." --out /tmp/t.mp3
 python3 scripts/transcreve.py --in /tmp/t.mp3 --outdir /tmp/tr && cat /tmp/tr/transcript.txt
-python3 .claude/skills/makeshorts/scripts/qa_short.py seu_video.mp4 --caption legenda.txt
+python3 .claude/skills/arckhe-makeshorts/scripts/qa_short.py seu_video.mp4 --caption legenda.txt
 ```
 
 ## Rodar sem ficar olhando (tmux)
