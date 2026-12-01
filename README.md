@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![MakeShorts](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-makeshorts/guia/)
+[![MakeShorts](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-makeshorts/guia/index.html)
 
 Do **tema** ao **short publicado** dentro do Claude Code: roteiro em 3 atos, voz ou avatar, b-roll real,
 edição vertical 1080x1920, portão de qualidade automático, legenda com hashtags e agendamento nas redes,
@@ -255,4 +255,4 @@ O formato de saída de `voz.py` segue a extensão de `--out` (`.wav`, `.mp3`…)
 
 ---
 
-Projeto aberto e gratuito do **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-makeshorts)**.
+Projeto aberto e gratuito do **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-makeshorts/guia/index.html)**.
