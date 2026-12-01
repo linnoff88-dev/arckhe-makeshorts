@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![MakeShorts](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![MakeShorts](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-makeshorts/guia/en/)
 
 From **topic** to **published short** inside Claude Code: 3-act script, voice or avatar, real b-roll,
 1080x1920 vertical editing, automatic quality gate, caption with hashtags and social scheduling,
@@ -10,7 +10,7 @@ plus the "comment WORD" → DM funnel. Runs on a GPU machine (fully local) or on
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-makeshorts/guia/en/**
 
 ---
 
@@ -101,7 +101,7 @@ arckhe-makeshorts/
 Prerequisites: **Claude Code** (subscription), `ffmpeg`, `python3`, `node`/`npx`.
 
 ```bash
-git clone https://github.com/linnoff88-dev/makeshorts.git
+git clone https://github.com/linnoff88-dev/arckhe-makeshorts.git
 cd makeshorts
 bash scripts/instalar.sh --check   # only checks dependencies
 bash scripts/instalar.sh           # links ~/.claude/skills/makeshorts and creates .env

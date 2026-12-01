@@ -40,7 +40,7 @@ claude   # faça o login uma vez
 pip install --user edge-tts
 
 # 4. makeshorts
-git clone https://github.com/linnoff88-dev/makeshorts.git && cd makeshorts
+git clone https://github.com/linnoff88-dev/arckhe-makeshorts.git && cd makeshorts
 bash scripts/instalar.sh          # liga a skill e cria .env
 
 # 5. motor de ediçêo (HyperFrames, roda em CPU)

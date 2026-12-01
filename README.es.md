@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![MakeShorts](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![MakeShorts](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-makeshorts/guia/es/)
 
 Del **tema** al **short publicado** dentro de Claude Code: guion en 3 actos, voz o avatar, b-roll real,
 edición vertical 1080x1920, control de calidad automático, descripción con hashtags y programación en redes,
@@ -10,7 +10,7 @@ y además el embudo "comenta PALABRA" → DM. Corre en la máquina con GPU (todo
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-makeshorts/guia/es/**
 
 ---
 
@@ -101,7 +101,7 @@ arckhe-makeshorts/
 Requisitos previos: **Claude Code** (suscripción), `ffmpeg`, `python3`, `node`/`npx`.
 
 ```bash
-git clone https://github.com/linnoff88-dev/makeshorts.git
+git clone https://github.com/linnoff88-dev/arckhe-makeshorts.git
 cd makeshorts
 bash scripts/instalar.sh --check   # solo revisa las dependencias
 bash scripts/instalar.sh           # enlaza ~/.claude/skills/makeshorts y crea .env
