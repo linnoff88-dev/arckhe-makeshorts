@@ -1,7 +1,7 @@
 # Públicos e tipos de vídeo (vindos do promoavatar3)
 
 **Fonte oficial** (dor e promessa completas, atualizadas lá):
-`~/projetos/promoavatar3/.claude/skills/ARCKHÉclub-textos/SKILL.md` (tabela "Os 10 públicos"). Leia de lá antes de
+`~/projetos/promoavatar3/.claude/skills/ARCKHÉ AI-textos/SKILL.md` (tabela "Os 10 públicos"). Leia de lá antes de
 escrever para um público; esta página só resume e mapeia para os perfis do makeshorts.
 
 Regra do promoavatar3 que vale aqui: **a dor vem antes da soluçêo**, e o CTA só cita o que existe no catálogo
