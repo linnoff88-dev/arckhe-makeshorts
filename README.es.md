@@ -255,4 +255,4 @@ El formato de salida de `voz.py` sigue la extensión de `--out` (`.wav`, `.mp3`�
 
 ---
 
-Proyecto abierto y gratuito de **[ARCKHÉ AI](https://ARCKHÉ AI)**.
+Proyecto abierto y gratuito de **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)**.
