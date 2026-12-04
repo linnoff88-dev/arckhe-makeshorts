@@ -162,14 +162,14 @@ Sin la skill, usa los prompts de [`prompts/README.md`](prompts/README.md) (en po
 | CTA | 28–32 s | `Comenta "IA" y te mando el enlace` |
 
 ~75 palabras, lenguaje sencillo, una idea por short, datos solo de fuente oficial, **3 versiones** para
-elegir. Detalles y bancos de ganchos: [`references/roteiro.md`](.claude/skills/arckhe-makeshorts/references/roteiro.md) (en portugués).
+elegir. Detalles y bancos de ganchos: [`references/roteiro.md`](https://linnoff88-dev.github.io/arckhe-makeshorts/) (en portugués).
 
 ## Especificación visual
 
 1080x1920 · ≤ 59 s (ideal 25–45) · visual desde el frame 0 · pantalla dividida (tema arriba, rostro abajo) ·
 subtítulos de 1–3 palabras en píldora oscura con palabra clave ámbar · punch-in + flash en cada cambio ·
 SFX cortos, sin música · texto lejos del borde inferior y nunca sobre el rostro · audio en -14 LUFS ·
-CTA con el rostro visible. Completo: [`references/spec-visual.md`](.claude/skills/arckhe-makeshorts/references/spec-visual.md) (en portugués).
+CTA con el rostro visible. Completo: [`references/spec-visual.md`](https://linnoff88-dev.github.io/arckhe-makeshorts/) (en portugués).
 
 ## Control de QA
 
@@ -178,7 +178,7 @@ python3 .claude/skills/arckhe-makeshorts/scripts/qa_short.py final.mp4 --caption
 ```
 
 ```
-✅ duraçêo        31.2s
+✅ duração        31.2s
 ✅ formato        1080x1920
 ✅ loudness       -14.1 LUFS
 ✅ gancho visual  sem tela preta no início
@@ -197,9 +197,9 @@ sobre el rostro, legibilidad) Claude lo revisa mirando 3 frames.
   más que eso), específicos y variados. Etiqueta de IA activada cuando hay avatar o voz sintética.
 - **Programación:** Metricool MCP (`getBrandSettings` → `getBestTimeToPostByNetwork` →
   `createScheduledPostForReview` / `createScheduledPost`). Siempre con tu confirmación previa.
-  Detalles: [`references/publicar.md`](.claude/skills/arckhe-makeshorts/references/publicar.md) (en portugués).
+  Detalles: [`references/publicar.md`](https://linnoff88-dev.github.io/arckhe-makeshorts/) (en portugués).
 - **Embudo:** "Comenta IA" → respuesta pública → DM con botón → enlace. Configuración en ManyChat paso a
-  paso: [`references/funil-dm.md`](.claude/skills/arckhe-makeshorts/references/funil-dm.md) (en portugués).
+  paso: [`references/funil-dm.md`](https://linnoff88-dev.github.io/arckhe-makeshorts/) (en portugués).
 
 ## Correr en un VPS con APIs (sin voz local)
 

@@ -162,14 +162,14 @@ Without the skill, use the prompts in [`prompts/README.md`](prompts/README.md) (
 | CTA | 28–32 s | `Comment "AI" and I'll send you the link` |
 
 ~75 words, plain language, one idea per short, facts only from official sources, **3 versions** to
-choose from. Details and hook banks: [`references/roteiro.md`](.claude/skills/arckhe-makeshorts/references/roteiro.md) (in Portuguese).
+choose from. Details and hook banks: [`references/roteiro.md`](https://linnoff88-dev.github.io/arckhe-makeshorts/) (in Portuguese).
 
 ## Visual specification
 
 1080x1920 · ≤ 59 s (ideal 25–45) · visual from frame 0 · split screen (topic on top, face below) ·
 1–3 word captions in a dark pill with an amber keyword · punch-in + flash on each change ·
 short SFX, no music · text away from the bottom edge and never over the face · audio at -14 LUFS ·
-CTA with the face visible. Full spec: [`references/spec-visual.md`](.claude/skills/arckhe-makeshorts/references/spec-visual.md) (in Portuguese).
+CTA with the face visible. Full spec: [`references/spec-visual.md`](https://linnoff88-dev.github.io/arckhe-makeshorts/) (in Portuguese).
 
 ## QA gate
 
@@ -178,7 +178,7 @@ python3 .claude/skills/arckhe-makeshorts/scripts/qa_short.py final.mp4 --caption
 ```
 
 ```
-✅ duraçêo        31.2s
+✅ duração        31.2s
 ✅ formato        1080x1920
 ✅ loudness       -14.1 LUFS
 ✅ gancho visual  sem tela preta no início
@@ -197,9 +197,9 @@ over the face, legibility) Claude checks by looking at 3 frames.
   than that), specific and varied. AI label turned on when there's an avatar or synthetic voice.
 - **Scheduling:** Metricool MCP (`getBrandSettings` → `getBestTimeToPostByNetwork` →
   `createScheduledPostForReview` / `createScheduledPost`). Always with your confirmation first.
-  Details: [`references/publicar.md`](.claude/skills/arckhe-makeshorts/references/publicar.md) (in Portuguese).
+  Details: [`references/publicar.md`](https://linnoff88-dev.github.io/arckhe-makeshorts/) (in Portuguese).
 - **Funnel:** "Comment AI" → public reply → DM with button → link. Step-by-step ManyChat
-  setup: [`references/funil-dm.md`](.claude/skills/arckhe-makeshorts/references/funil-dm.md) (in Portuguese).
+  setup: [`references/funil-dm.md`](https://linnoff88-dev.github.io/arckhe-makeshorts/) (in Portuguese).
 
 ## Running on a VPS with APIs (no local voice)
 

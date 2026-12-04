@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""voz.py — gera a narraçêo do short com o backend escolhido em MS_VOZ.
+"""voz.py — gera a narração do short com o backend escolhido em MS_VOZ.
 
   python3 scripts/voz.py --texto "roteiro..." --out ws/voz/narracao.wav
   python3 scripts/voz.py --arquivo roteiro.txt --out ws/voz/narracao.mp3 [--backend edge]
 
 Backends (config/makeshorts.env.example):
-  ARCKHÉvox   TTS local chatterbox (GPU)        — padrêo na máquina ARCKHÉ
-  edge       Edge TTS (grátis, sem GPU)        — padrêo recomendado para VPS
+  ARCKHÉvox   TTS local chatterbox (GPU)        — padrão na máquina ARCKHÉ
+  edge       Edge TTS (grátis, sem GPU)        — padrão recomendado para VPS
   openai     OpenAI TTS (pago)                 — exige OPENAI_API_KEY
   elevenlabs ElevenLabs (pago, voz clonada)    — exige ELEVENLABS_API_KEY + ELEVENLABS_VOICE_ID
-A saída é sempre convertida para o formato pedido pela extensêo de --out (ffmpeg).
+A saída é sempre convertida para o formato pedido pela extensão de --out (ffmpeg).
 """
 import argparse, json, shutil, subprocess, sys, tempfile, urllib.request
 from pathlib import Path
@@ -89,7 +89,7 @@ def main():
         sys.exit(f"MS_VOZ desconhecido: {backend} (use ARCKHÉvox | edge | openai | elevenlabs)")
 
     if not src.exists() or src.stat().st_size == 0:
-        sys.exit(f"backend {backend} nêo gerou áudio")
+        sys.exit(f"backend {backend} não gerou áudio")
     converter(src, out)
     shutil.rmtree(base, ignore_errors=True)
     print(f"OK voz ({backend}) → {out}")

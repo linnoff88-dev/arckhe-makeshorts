@@ -1,4 +1,4 @@
-"""Testes do portêo qa_short.py com vídeos sintéticos (ffmpeg lavfi, local).
+"""Testes do portão qa_short.py com vídeos sintéticos (ffmpeg lavfi, local).
 Rodar: python3 -m pytest tests/ -q   (ou python3 tests/test_qa_short.py)"""
 import json, subprocess, sys, tempfile
 from pathlib import Path
@@ -9,7 +9,7 @@ TMP = Path(tempfile.mkdtemp(prefix="qa-short-"))
 
 def make(name, dur=25, size="1080x1920", fps=30, black=0.0, audio=True, loud=True, busy=True):
     out = TMP / f"{name}.mp4"
-    # fundo com conteúdo (testsrc2 muda o tempo todo) ou cor lisa (parado, sem informaçêo)
+    # fundo com conteúdo (testsrc2 muda o tempo todo) ou cor lisa (parado, sem informação)
     src = f"testsrc2=size={size}:rate={fps}:d={dur}" if busy else f"color=c=0x0D1321:size={size}:rate={fps}:d={dur}"
     vf = f"drawbox=enable='lt(t,{black})':x=0:y=0:w=iw:h=ih:color=black:t=fill" if black else "null"
     cmd = ["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-f", "lavfi", "-i", src]
@@ -44,12 +44,12 @@ def test_bom_passa():
 
 def test_longo_demais_falha():
     code, c = qa(make("longo", dur=65))
-    assert code == 1 and c["duraçêo"] == "FALHA"
+    assert code == 1 and c["duração"] == "FALHA"
 
 
 def test_longo_ok_no_perfil_mini_aula():
     code, c = qa(make("longo2", dur=65), "--profile", "mini-aula")
-    assert c["duraçêo"] in ("OK", "AVISO") and code == 0, c
+    assert c["duração"] in ("OK", "AVISO") and code == 0, c
 
 
 def test_horizontal_falha():
@@ -79,12 +79,12 @@ def test_baixo_volume_falha():
 
 def test_legenda_longa_e_sobreposta_falham():
     code, c = qa(make("leg"), "--srt", str(srt("longa", [(0, 2, "uma frase inteira de legenda"), (1.5, 3, "sobreposta")])))
-    assert code == 1 and c["legendas (palavras)"] == "FALHA" and c["legendas (sobreposiçêo)"] == "FALHA"
+    assert code == 1 and c["legendas (palavras)"] == "FALHA" and c["legendas (sobreposição)"] == "FALHA"
 
 
 def test_fundo_liso_parado_pede_revisao():
     code, c = qa(make("liso", busy=False))
-    assert c["frame 0 (informaçêo)"] == "AVISO" and c["trechos parados"] == "AVISO"
+    assert c["frame 0 (informação)"] == "AVISO" and c["trechos parados"] == "AVISO"
 
 
 def test_arquivo_invalido_falha_nao_passa():
@@ -147,7 +147,7 @@ def lote(*videos):
 def test_lote_acusa_frame0_repetido():
     a, b = make("lote-a"), make("lote-b")          # mesmo testsrc2 → frame 0 idêntico
     code, rep = lote(a, b)
-    assert code == 0 and rep["repetidos"], rep    # aviso, nêo reprova
+    assert code == 0 and rep["repetidos"], rep    # aviso, não reprova
 
 
 def test_lote_sem_repeticao():

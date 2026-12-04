@@ -162,14 +162,14 @@ Sem a skill, use os prompts de [`prompts/README.md`](prompts/README.md).
 | CTA | 28–32 s | `Comenta "IA" que eu te mando o link` |
 
 ~75 palavras, linguagem simples, uma ideia por short, fatos só de fonte oficial, **3 versões** para
-escolher. Detalhes e bancos de gancho: [`references/roteiro.md`](.claude/skills/arckhe-makeshorts/references/roteiro.md).
+escolher. Detalhes e bancos de gancho: [`references/roteiro.md`](https://linnoff88-dev.github.io/arckhe-makeshorts/).
 
 ## Especificação visual
 
 1080x1920 · ≤ 59 s (ideal 25–45) · visual desde o frame 0 · tela dividida (tema em cima, rosto embaixo) ·
 legendas de 1–3 palavras em pílula escura com palavra-chave âmbar · punch-in + flash por troca ·
 SFX curtos, sem música · texto fora da borda de baixo e nunca sobre o rosto · áudio em -14 LUFS ·
-CTA com o rosto visível. Completo: [`references/spec-visual.md`](.claude/skills/arckhe-makeshorts/references/spec-visual.md).
+CTA com o rosto visível. Completo: [`references/spec-visual.md`](https://linnoff88-dev.github.io/arckhe-makeshorts/).
 
 ## Portão de QA
 
@@ -197,9 +197,9 @@ sobre rosto, legibilidade) o Claude confere olhando 3 frames.
   disso), específicas e variadas. Rótulo de IA ligado quando há avatar ou voz sintética.
 - **Agendamento:** Metricool MCP (`getBrandSettings` → `getBestTimeToPostByNetwork` →
   `createScheduledPostForReview` / `createScheduledPost`). Sempre com sua confirmação antes.
-  Detalhes: [`references/publicar.md`](.claude/skills/arckhe-makeshorts/references/publicar.md).
+  Detalhes: [`references/publicar.md`](https://linnoff88-dev.github.io/arckhe-makeshorts/).
 - **Funil:** "Comenta IA" → resposta pública → DM com botão → link. Configuração no ManyChat passo a
-  passo: [`references/funil-dm.md`](.claude/skills/arckhe-makeshorts/references/funil-dm.md).
+  passo: [`references/funil-dm.md`](https://linnoff88-dev.github.io/arckhe-makeshorts/).
 
 ## Rodar numa VPS com APIs (sem voz local)
 
