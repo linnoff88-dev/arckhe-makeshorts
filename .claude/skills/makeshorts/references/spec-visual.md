@@ -34,7 +34,7 @@ O Nei achou "irreal, exagerado" o lote com cena de IA impossível em cima e avat
 - **Cena cotidiana e plausível**: mesa, celular, planilha, padaria normal, escritório real. A surpresa vem da
   ideia, não do efeito. **Proibido**: onda gigante, objeto falando, entrevista de rua ou telejornal simulado
   ("AO VIVO", logo de emissora), qualquer coisa que pareça notícia real.
-- **Mesmo mundo**: avatar e cena com luz e tom parecidos; não empilhar uma cena cARCKHÉtográfica azul/laranja
+- **Mesmo mundo**: avatar e cena com luz e tom parecidos; não empilhar uma cena cinematográfica azul/laranja
   sobre o rosto num fundo real de outra luz.
 - **Clichês proibidos** (promoavatar3): holograma, HUD, matrix, cérebro de circuitos, robô apertando mão,
   lâmpada, texto dentro da imagem gerada.
